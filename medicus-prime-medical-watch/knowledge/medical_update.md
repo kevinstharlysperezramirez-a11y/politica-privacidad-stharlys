@@ -1,307 +1,307 @@
 # MEDICUS PRIME — Medical Intelligence Feed
 
-> Actualizado: **2026-11-29T21:12+00:00**
+> Actualizado: **2026-12-01T03:41+00:00**
 > Salida de vigilancia bibliográfica automatizada. Verifica siempre el artículo original antes de utilizar la evidencia clínicamente.
 
 ## ARTÍCULOS DETECTADOS
 
-### 1. Association of Clonal Hematopoiesis Mutations With Incident Atrial Fibrillation: A Systematic Review and Meta-Analysis.
-**Área:** Cardiología y medicina vascular
-**Fecha:** 2026-11-20
-**Revista:** JACC Adv
+### 1. Factor XII-A New Therapeutic Target? A Systematic Review.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2026-01-29
+**Revista:** Int J Mol Sci
 **Tipo:** No especificado
-**Autores:** Nasrollahizadeh A, Mehdizadeh M, Armani Moghadam S, Rahmati S, Javankiani S, Khan HR.
-**PMID:** 43063594  **DOI:** 10.1016/j.jacadv.2026.103490
+**Autores:** Krajewska K, Pawlus J, Ptaszynska K, Lisowska A.
+**PMID:** 41683756  **DOI:** 10.3390/ijms27031331
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43063594/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/41683756/
 
-### 2. Identifying moderators and characterizing responder subgroups of complementary and integrative health treatment among active-duty service members with chronic pain: A secondary analysis of a quasi-experimental cohort study using a causal forest approach.
-**Área:** Genética, genómica y medicina molecular
+### 2. The Efficacy and Safety of Dalfampridine on Cognition and Fatigue in People With Multiple Sclerosis: A Systematic Review and Meta-Analysis.
+**Área:** Neurología, neurociencias y lesión del sistema nervioso
+**Fecha:** 2027
+**Revista:** International journal of MS care
+**Tipo:** Journal Article
+**Autores:** Halabi MH, Alromayan R, Almutairi M, Alasmari H, AlGhamdi MA, Makkawi S
+**PMID:** 42974622  **DOI:** 10.7224/1537-2073.2026-004
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42974622/
+
+### 3. H-shaped sponge positioner prevents pressure injuries during prolonged prone ventilation in acute respiratory distress syndrome: a single-center, open-label, randomized controlled trial.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2027 Mar-Apr 01
+**Revista:** Medical gas research
+**Tipo:** Journal Article, Randomized Controlled Trial
+**Autores:** Wang Y, Liu J, Chen S, Tian S, Hu S, Tang B, Zeng L, Luo L
+**PMID:** 43062006  **DOI:** 10.4103/mgr.MEDGASRES-D-25-00150
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43062006/
+
+### 4. Real-world impact and effectiveness of universal respiratory syncytial virus vaccination during pregnancy on infant hospitalisations in Buenos Aires: a multicentre retrospective cohort study across two consecutive seasons (2024-2025).
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2027
+**Revista:** Lancet regional health. Americas
+**Tipo:** Journal Article
+**Autores:** Dvorkin J, Parada D, Razzini JL, Crespi MS, Guiñazú GG, Merlino R, Palau J, Pichinenda M
+**PMID:** 43106016  **DOI:** 10.1016/j.lana.2026.101710
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106016/
+
+### 5. Non-invasive Ventilation in Adult Cancer Patients With Acute Respiratory Failure: A Systematic Review of Clinical Outcomes and Predictors of Failure.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2025-12-09
+**Revista:** Cureus
+**Tipo:** No especificado
+**Autores:** Abu Zaher M, El Jundi O, Arain H.
+**PMID:** 41523392  **DOI:** 10.7759/cureus.98833
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/41523392/
+
+### 6. Environmental microbial exposure as an under-measured exposome domain: Links to host microbiomes, immune regulation, and disease epidemiology.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2027
+**Revista:** Journal of environmental health science & engineering
+**Tipo:** Journal Article, Review
+**Autores:** Parekh Y, Parmar V
+**PMID:** 43069764  **DOI:** 10.1007/s40201-026-01012-z
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43069764/
+
+### 7. Molecular landscape of inflammatory bowel disease: From molecular mechanisms to emerging pharmacological strategies.
+**Área:** Gastroenterología, hepatología y nutrición
+**Fecha:** 2027
+**Revista:** European journal of pharmacology
+**Tipo:** Journal Article, Review
+**Autores:** Ripa JD, Yeshi K, Field M, Smithson J, Wangchuk P
+**PMID:** 43044750  **DOI:** 10.1016/j.ejphar.2026.179578
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43044750/
+
+### 8. Kidney effects of inhaled nitric oxide in critically ill patients: from pathophysiological considerations to clinical implications.
+**Área:** Nefrología y urología
+**Fecha:** 2027 Mar-Apr 01
+**Revista:** Medical gas research
+**Tipo:** Journal Article, Review
+**Autores:** Robert A, Gonze A, Bulpa P, Hauquiert B
+**PMID:** 43061996  **DOI:** 10.4103/mgr.MEDGASRES-D-26-00116
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43061996/
+
+### 9. Gegen qinlian decoction alleviates DSS-induced colitis through modulation of intestinal stem cell homeostasis and M1 macrophage polarization.
+**Área:** Gastroenterología, hepatología y nutrición
+**Fecha:** 2027
+**Revista:** Journal of ethnopharmacology
+**Tipo:** Journal Article
+**Autores:** Wang M, Yang X, Ji N, Wang X, Cheng Y, Liu Z, Ren L, Leng Z
+**PMID:** 42977005  **DOI:** 10.1016/j.jep.2026.122594
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42977005/
+
+### 10. Artificial intelligence and radiomics in drug-induced interstitial lung disease.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2026-05-05
+**Revista:** ERJ Open Res
+**Tipo:** No especificado
+**Autores:** Marchi G, Fanni SC, Mercier M, Cefalo J, Salerni C, Ferioli M, Candoli P, Romei C, Gori L, Cucchiara F, Cenerini G, Guglielmi G, Pistelli F, Carrozzi L, Mondoni M.
+**PMID:** 42094223  **DOI:** 10.1183/23120541.01150-2025
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42094223/
+
+### 11. An engineered probiotic yeast converts extracellular ATP into adenosine to alleviate experimental colitis.
+**Área:** Gastroenterología, hepatología y nutrición
+**Fecha:** 2027
+**Revista:** Microbiological research
+**Tipo:** Journal Article
+**Autores:** Liu H, Zhang M, Wu W, Deng Q, Li X, Ma R, Bai L, Huang B
+**PMID:** 43033677  **DOI:** 10.1016/j.micres.2026.128819
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43033677/
+
+### 12. Association of retinal abnormalities and adverse cardiac events in patients with coronary artery disease and type 2 diabetes.
+**Área:** Endocrinología, metabolismo y obesidad
+**Fecha:** 2027
+**Revista:** Scandinavian cardiovascular journal : SCJ
+**Tipo:** Journal Article
+**Autores:** Qian HMK, Konttinen AKE, Holmström LTA, Wirkkala JPK, King ISE, Lepojärvi ES, Tulppo MP, Perkiömäki JS
+**PMID:** 43018112  **DOI:** 10.1080/14017431.2026.2748774
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43018112/
+
+### 13. ROS-scavenging and anti-inflammatory DNA hydrogel enables aptamer-anchored delivery of stem cells from human exfoliated deciduous teeth for synergistic spinal cord injury repair.
+**Área:** Neurología, neurociencias y lesión del sistema nervioso
+**Fecha:** 2027
+**Revista:** Biomaterials
+**Tipo:** Journal Article
+**Autores:** Zhang Q, Dong N, Xu H, Zhang Y, Wu F, Zhang H, Guo X, Zhang X
+**PMID:** 43044507  **DOI:** 10.1016/j.biomaterials.2026.124776
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43044507/
+
+### 14. Metabolism-guided lattice strain engineering for eradicating implant infections via bacterial energy reprogramming.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2027
+**Revista:** Biomaterials
+**Tipo:** Journal Article
+**Autores:** Wan X, Cao J, Zhang Z, Dong G, Zhao C, Zhang X, Li J, Huang Y
+**PMID:** 43044508  **DOI:** 10.1016/j.biomaterials.2026.124770
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43044508/
+
+### 15. Atomically dispersed nanoactivators drive innate mitochondrial biogenesis for active neuroprotection in ischemic stroke.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2027
+**Revista:** Bioactive materials
+**Tipo:** Journal Article
+**Autores:** Liu M, Lin M, Chen M, Huang Q, Xia C, Chen L, Chen Y, Zhang J
+**PMID:** 43041721  **DOI:** 10.1016/j.bioactmat.2026.10.037
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43041721/
+
+### 16. Defect-engineered piezoelectric heterointerfaces enable ultrasound-amplified built-in electric fields for bacterial envelope destabilization and implant infection control.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2027
+**Revista:** Bioactive materials
+**Tipo:** Journal Article
+**Autores:** Liu P, Lu S, Chen J, Cheng H, Yan J, Yao X, Wang G, Zhang X
+**PMID:** 43041653  **DOI:** 10.1016/j.bioactmat.2026.11.010
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43041653/
+
+### 17. ESICM LIVES 2026.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2026-10-09
+**Revista:** Intensive Care Med Exp
+**Tipo:** No especificado
+**Autores:** No disponible
+**PMID:** 42855639  **DOI:** 10.1186/s40635-026-00962-w
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42855639/
+
+### 18. 45th International Symposium on Intensive Care & Emergency Medicine.
+**Área:** Neumología y medicina respiratoria
+**Fecha:** 2026-07-02
+**Revista:** Crit Care
+**Tipo:** No especificado
+**Autores:** No disponible
+**PMID:** 42393775  **DOI:** 10.1186/s13054-026-05916-y
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42393775/
+
+### 19. Hepatic ITGBL1 promotes fibrogenesis and ductular remodeling through integrin-dependent latent TGF-β activation.
+**Área:** Gastroenterología, hepatología y nutrición
+**Fecha:** 2027
+**Revista:** Biochimica et biophysica acta. Molecular basis of disease
+**Tipo:** Journal Article
+**Autores:** He MK, Chen YH, Chen KC, Huang CT, Tang CC, Yang DJ, Lee CH, Hsu CC
+**PMID:** 42998337  **DOI:** 10.1016/j.bbadis.2026.168521
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42998337/
+
+### 20. PDE4B inhibition attenuates intestinal inflammation with reducing glycolysis in macrophages.
+**Área:** Gastroenterología, hepatología y nutrición
+**Fecha:** 2027
+**Revista:** European journal of pharmacology
+**Tipo:** Journal Article
+**Autores:** Mao H, Lu Y, Peng S, Xiao Y, Wang Y
+**PMID:** 43044749  **DOI:** 10.1016/j.ejphar.2026.179587
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43044749/
+
+### 21. Protective effect of curcuma longa, allium sativum and syzygium cumini on diabetic nephropathy in streptozotocin-induced diabetes in wistar rats.
+**Área:** Nefrología y urología
+**Fecha:** 2027
+**Revista:** Journal of diabetes and metabolic disorders
+**Tipo:** Journal Article
+**Autores:** Saifi A, Khan J, Hussain MS, Tomar S
+**PMID:** 43106895  **DOI:** 10.1007/s40200-026-02136-7
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106895/
+
+### 22. The role of religious coping among hemodialysis patients: a cross-sectional path analysis.
+**Área:** Nefrología y urología
 **Fecha:** 2027
 **Revista:** International journal of nursing studies advances
 **Tipo:** Journal Article
-**Autores:** Shimada S, Wi D, Flynn DM, Park C, Shiba K, Ledesma S, Snow TJ, McQuinn HM
-**PMID:** 43107336  **DOI:** 10.1016/j.ijnsa.2026.100747
+**Autores:** Hanifi N, Karimi Z, Gheiasi SF, Amini K
+**PMID:** 43106833  **DOI:** 10.1016/j.ijnsa.2026.100750
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43107336/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106833/
 
-### 3. Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.
-**Área:** Fisiología, bioquímica y biología celular
+### 23. Bizarre parasitic leiomyoma mimicking ovarian malignancy with severe hydroureteronephrosis in an 84-year-old woman: a case report.
+**Área:** Nefrología y urología
+**Fecha:** 2027
+**Revista:** Case reports in women's health
+**Tipo:** Case Reports, Journal Article
+**Autores:** Lataifeh J, Amaireh EA, Lataifeh L, Mustafa QM, Lataifeh I
+**PMID:** 43106884  **DOI:** 10.1016/j.crwh.2026.e00874
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106884/
+
+### 24. Usual care fluid management and acceptability of protocolised fluid removal: A process evaluation of the NEPTUNE trial.
+**Área:** Nefrología y urología
+**Fecha:** 2027
+**Revista:** Critical care and resuscitation : journal of the Australasian Academy of Critical Care Medicine
+**Tipo:** Journal Article
+**Autores:** Zaga CJ, Carey K, Fealy N, White K, Burgess N, Bellomo R, Graco M, See EJ
+**PMID:** 43105919  **DOI:** 10.1016/j.ccrj.2026.100232
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43105919/
+
+### 25. Beyond proximal promoters: Tangshen Formula suppresses HK-2 cell fibrosis by modulating the SP1/sEH axis and PI3K/AKT/FOXO1 pathway.
+**Área:** Nefrología y urología
+**Fecha:** 2027
+**Revista:** Cytotechnology
+**Tipo:** Journal Article
+**Autores:** Jiang Y, Deng G, Zhao M, Zhu H, Kong X, Liu Y, Gao P, Cao Y
+**PMID:** 43108995  **DOI:** 10.1007/s10616-026-01117-1
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43108995/
+
+### 26. Assessment of biomedical hydrogels versus animal gingiva tissue: implications for engineered 3D gingival model.
+**Área:** Endocrinología, metabolismo y obesidad
 **Fecha:** 2027
 **Revista:** In vitro models
-**Tipo:** Journal Article, Review
-**Autores:** Venkataramaiah C
-**PMID:** 43061281  **DOI:** 10.1007/s44164-026-00162-6
+**Tipo:** Journal Article
+**Autores:** AlFatlawi ZM, Alotaibi FF, Sharifulden NSAN, Aljaber MB, Barrios Silva LV, Huang M, D'Aiuto F, Chau DYS
+**PMID:** 43105124  **DOI:** 10.1007/s44164-026-00163-5
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43061281/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43105124/
 
-### 4. Human blood-brain barrier models for intracerebral hemorrhage: From conventional in vitro systems to advanced microphysiological platforms.
-**Área:** Genética, genómica y medicina molecular
+### 27. Reconstruction and application of an enzyme- and thermodynamics-constrained genome-scale metabolic model of Zymomonas mobilis based on multi-omics data integration.
+**Área:** Endocrinología, metabolismo y obesidad
 **Fecha:** 2027
-**Revista:** In vitro models
-**Tipo:** Journal Article, Review
-**Autores:** Mishra A, Kapoor A, Srivastava G, Sharma N, Tripathi SM, Mishra S, Gupta PC, Kumar J
-**PMID:** 43104993  **DOI:** 10.1007/s44164-026-00159-1
+**Revista:** Synthetic and systems biotechnology
+**Tipo:** Journal Article
+**Autores:** Wu Y, Chen Y, Li J, Bao W, Wu S, Yuan Q, Ma H, Mao Z
+**PMID:** 43107218  **DOI:** 10.1016/j.synbio.2026.11.001
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43104993/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43107218/
 
-### 5. Nucleic acid amplification testing for obligate intracellular and cell wall-deficient bacteria: from assay performance to clinical interpretation, a structured narrative review.
-**Área:** Microbiología, infectología y resistencia antimicrobiana
-**Fecha:** 2027
-**Revista:** Diagnostic microbiology and infectious disease
-**Tipo:** Journal Article, Review
-**Autores:** Naderi M, Sadidi R, Besharati R, Kebriae A, Azimian A
-**PMID:** 42976630  **DOI:** 10.1016/j.diagmicrobio.2026.117721
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42976630/
-
-### 6. Next-generation anti-obesity drugs: emerging molecular targets and translational opportunities.
-**Área:** Fisiología, bioquímica y biología celular
+### 28. Redefining lifestyle interventions in the GLP-1-based therapies era.
+**Área:** Endocrinología, metabolismo y obesidad
 **Fecha:** 2027
 **Revista:** Journal of diabetes and metabolic disorders
-**Tipo:** Journal Article, Review
-**Autores:** Shetty S, Rangle A, Mukherjee AG, Bharti AK, Jena SP, Prince SE, Gopalakrishnan AV
-**PMID:** 43065563  **DOI:** 10.1007/s40200-026-02101-4
+**Tipo:** Letter
+**Autores:** Namazi N, Larijani B
+**PMID:** 43095075  **DOI:** 10.1007/s40200-026-02133-w
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43065563/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43095075/
 
-### 7. Super-speciality medicine in India: A critical review of growth referral gaps and cluster-based reform.
-**Área:** Genética, genómica y medicina molecular
+### 29. Mortality patterns over two decades in U.S. adults with both diabetes and hypothyroidism: a retrospective analysis.
+**Área:** Endocrinología, metabolismo y obesidad
 **Fecha:** 2027
-**Revista:** Health policy OPEN
-**Tipo:** Journal Article, Review
-**Autores:** Ghosh K
-**PMID:** 43065585  **DOI:** 10.1016/j.hpopen.2026.100195
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43065585/
-
-### 8. Bioactive mitochondria-targeted nanomedicines for cancer therapy: controlled activation, organelle bioactivity, and translational design.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2027
-**Revista:** Bioactive materials
-**Tipo:** Journal Article, Review
-**Autores:** Zhang X, Wu Y, Kang L, Cai H, Lu H, Yin T, Sun H, Hu Y
-**PMID:** 43107310  **DOI:** 10.1016/j.bioactmat.2026.10.040
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43107310/
-
-### 9. Low-Dose Colchicine Therapy in Coronary Syndromes: A 10-Year Literature Review of Clinical Evidence.
-**Área:** Cardiología y medicina vascular
-**Fecha:** 2026-11-01
-**Revista:** Clin Cardiol
-**Tipo:** No especificado
-**Autores:** Lau A, Graham J, Mantonanakis K, Bonello J.
-**PMID:** 43079864  **DOI:** 10.1002/clc.70536
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43079864/
-
-### 10. CidIVA, a novel DivIVA domain-containing protein, is critical for cell envelope integrity and intracellular survival of mycobacteria.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2026-11-18
-**Revista:** PLoS Pathog
-**Tipo:** No especificado
-**Autores:** Kapoor Y, Dutta D, Suhas KS, Chakraborty A, Birua S, Priya A, Khan MZ, Adicherla H, Singh A, Kamat SS, Dhar N, Singh A, Nandicoori VK.
-**PMID:** 43050488  **DOI:** 10.1371/journal.ppat.1014706
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43050488/
-
-### 11. Virus-like particles enable highly efficient gene editing across porcine and avian in vitro, ex vivo, and in ovo models.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2026-11-11
-**Revista:** PLoS Biol
-**Tipo:** No especificado
-**Autores:** Pauli TM, von Heyl T, Rieblinger B, Schleibinger ST, Liang W, Schmauser A, Arullmoli M, Derrer P, Eckstein A, Jagana S, Gatti Corrêa C, Flisikowski K, Flisikowska T, Schusser B.
-**PMID:** 43013686  **DOI:** 10.1371/journal.pbio.3004105
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43013686/
-
-### 12. A genetic engineering toolkit for the probiotic yeast Saccharomyces boulardii.
-**Área:** Genética, genómica y medicina molecular
-**Fecha:** 2027
-**Revista:** Synthetic and systems biotechnology
+**Revista:** Journal of diabetes and metabolic disorders
 **Tipo:** Journal Article
-**Autores:** Dong H, Xiao C, Zhang Y
-**PMID:** 43036820  **DOI:** 10.1016/j.synbio.2026.10.013
+**Autores:** Shahab SH, Naqvi SM, Hassan T, Umair E, Ahmed M, Hameem MZ, Khan AU, Ghani MZ
+**PMID:** 43094797  **DOI:** 10.1007/s40200-026-02130-z
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43036820/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43094797/
 
-### 13. Engineering a PEG/Co-modified carbon paste electrode for highly sensitive voltammetric determination of ophthalmic antihistamine epinastine: From pharmaceutical analysis to ocular pharmacokinetics.
-**Área:** Farmacología y nuevos tratamientos
+### 30. Convergent paths in exploring neuronal dynamics.
+**Área:** Neurología, neurociencias y lesión del sistema nervioso
 **Fecha:** 2027
-**Revista:** Talanta
+**Revista:** Cognitive neurodynamics
 **Tipo:** Journal Article
-**Autores:** Al-Khateeb LA, Gamal M, Hussein OG
-**PMID:** 43002814  **DOI:** 10.1016/j.talanta.2026.130897
+**Autores:** Singer W
+**PMID:** 43109013  **DOI:** 10.1007/s11571-026-10608-y
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43002814/
-
-### 14. Editorial: Bacteriophages and CRISPR-Cas for combating multidrug-resistant bacteria.
-**Área:** Microbiología, infectología y resistencia antimicrobiana
-**Fecha:** 2027
-**Revista:** Microbiological research
-**Tipo:** Editorial
-**Autores:** Marti E, González-Villalobos E, Balcázar JL
-**PMID:** 42995122  **DOI:** 10.1016/j.micres.2026.128815
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42995122/
-
-### 15. MultiPepGen: A conditional generative framework for the de novo design of function-specific antimicrobial peptides.
-**Área:** Microbiología, infectología y resistencia antimicrobiana
-**Fecha:** 2027
-**Revista:** Computational biology and chemistry
-**Tipo:** Journal Article
-**Autores:** Orrego-Perez A, Mera-Banguero C, Orduz S, Branch-Bedoya JW
-**PMID:** 42976574  **DOI:** 10.1016/j.compbiolchem.2026.109515
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42976574/
-
-### 16. Modular engineering of aromatic metabolism in Corynebacterium glutamicum enables protocatechuic acid and gallic acid production.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2027
-**Revista:** Synthetic and systems biotechnology
-**Tipo:** Journal Article
-**Autores:** Pei J, Huang Q, Zhang B, Chu X, Wu X, Guo X, Ye B, Zhang B
-**PMID:** 43061058  **DOI:** 10.1016/j.synbio.2026.10.002
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43061058/
-
-### 17. A copper(II) complex-based cuproptosis-inducing system regulating metabolism and homeostasis for antitumor therapy.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2027
-**Revista:** Bioactive materials
-**Tipo:** Journal Article
-**Autores:** Guo C, Zhang Y, Lin L, Chen P, Cheng X, Fang Z, Wei X, Zhu G
-**PMID:** 43106022  **DOI:** 10.1016/j.bioactmat.2026.07.007
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106022/
-
-### 18. An injectable multifunctional hydrogel for targeted microenvironment regulation in diabetic meibomian gland dysfunction.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2027
-**Revista:** Bioactive materials
-**Tipo:** Journal Article
-**Autores:** Zhong Y, Qu J, Li X, Li D, Wang Q, Wang X, Zhou Q, Zhang H
-**PMID:** 43106019  **DOI:** 10.1016/j.bioactmat.2026.11.015
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106019/
-
-### 19. World Congress on Osteoporosis, Osteoarthritis and Musculoskeletal Diseases (WCO-IOF-ESCEO 2026).
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2026-11-20
-**Revista:** Aging Clin Exp Res
-**Tipo:** No especificado
-**Autores:** No disponible
-**PMID:** 43064873  **DOI:** 10.1007/s40520-026-03479-0
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43064873/
-
-### 20. Mitochondrial inner membrane partners of Aurora kinase A/AURKA and PHB2 shape organelle metabolic heterogeneity.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2026-11-18
-**Revista:** iScience
-**Tipo:** No especificado
-**Autores:** Caron C, Jolivet NY, Kantar D, Coyaud É, Bertolin G.
-**PMID:** 43105411  **DOI:** 10.1016/j.isci.2026.118279
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43105411/
-
-### 21. Effects of sulfur on the growth and metabolism of sulfur and nitrogen in cabbage.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2026-11-11
-**Revista:** PLoS One
-**Tipo:** No especificado
-**Autores:** Zhao Y, Yang Y, Deng Y, Chai X, Li L.
-**PMID:** 43013568  **DOI:** 10.1371/journal.pone.0359848
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43013568/
-
-### 22. MFMNet: Adaptive tri-layer graph pyramid with cross-scale attention router for synergistic drug prediction.
-**Área:** Fisiología, bioquímica y biología celular
-**Fecha:** 2026-11-10
-**Revista:** PLoS One
-**Tipo:** No especificado
-**Autores:** Wang L, Sun L, Pan J, Shao G, Shi G, Zhang G, Shi Y, Jin L.
-**PMID:** 43007996  **DOI:** 10.1371/journal.pone.0362586
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43007996/
-
-### 23. Biomedical properties and emerging translational potential of bovine milk extracellular vesicles.
-**Área:** Genética, genómica y medicina molecular
-**Fecha:** 2026-11-02
-**Revista:** Discov Nano
-**Tipo:** No especificado
-**Autores:** Guan X, Hou X, Meng W, Guo HD.
-**PMID:** 42970242  **DOI:** 10.1186/s11671-026-05090-8
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42970242/
-
-### 24. Hope Tempered by Caution: Public Beliefs in the USA about the Benefits and Drawbacks of Using Epigenetic Technologies in Clinical Care.
-**Área:** Genética, genómica y medicina molecular
-**Fecha:** 2026-08-05
-**Revista:** Public Health Genomics
-**Tipo:** No especificado
-**Autores:** Waters EA, Yuen C, Gaona Romero C, Maki J, Takenaka BP, Raisa A, Linnenbringer E, Hamilton JG, Mozersky J, Souroullas GP, Carter CR.
-**PMID:** 42555535  **DOI:** 10.1159/phg/aenag003
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42555535/
-
-### 25. Special Issue: EACR 2026 Congress: Innovative Cancer Science, 8-11 June 2026.
-**Área:** Genética, genómica y medicina molecular
-**Fecha:** 2026-08-01
-**Revista:** Mol Oncol
-**Tipo:** No especificado
-**Autores:** No disponible
-**PMID:** 42633749  **DOI:** 10.1002/1878-0261.70318
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42633749/
-
-### 26. Plenary Abstracts Session & Oral Presentations
-**Área:** Genética, genómica y medicina molecular
-**Fecha:** 2026-06-01
-**Revista:** Hemasphere
-**Tipo:** No especificado
-**Autores:** No disponible
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
-
-### 27. ICE2026/JES2026 Abstract Book
-**Área:** Genética, genómica y medicina molecular
-**Fecha:** 2026-05-14
-**Revista:** Endocr J
-**Tipo:** No especificado
-**Autores:** No disponible
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
-
-### 28. The 30<sup>th</sup> Scientific Conference of the Society on NeuroImmune Pharmacology in Annapolis, Maryland, May 3<sup>rd</sup> - 6<sup>th</sup>, 2026.
-**Área:** Genética, genómica y medicina molecular
-**Fecha:** 2026-03-01
-**Revista:** NeuroImmune Pharm Ther
-**Tipo:** No especificado
-**Autores:** Chang L, Sil S, Fields JA, Andrews A, Ramirez S, Noel R.
-**PMID:** 42058367  **DOI:** 10.1515/nipt-2026-0006
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42058367/
-
-### 29. Inflammation-targeted delivery of dexamethasone via anti-inflammatory p-coumaric acid polymer nanocarrier for combined therapy of rheumatoid arthritis with high biosafety.
-**Área:** Farmacología y nuevos tratamientos
-**Fecha:** 2027
-**Revista:** Biomaterials
-**Tipo:** Journal Article
-**Autores:** Wang L, Dai C, Li M, You X, Lan X, Zhang H, Wang J, Wu J
-**PMID:** 43044511  **DOI:** 10.1016/j.biomaterials.2026.124765
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43044511/
-
-### 30. Nose-to-brain delivery of multimodal nanoregulator restores metal-redox homeostasis and protects mitochondrial integrity for triple inhibitions of neuronal death in radiation-induced brain injury.
-**Área:** Farmacología y nuevos tratamientos
-**Fecha:** 2027
-**Revista:** Biomaterials
-**Tipo:** Journal Article
-**Autores:** Zhang Y, Wu B, Sheng X, Chen J, Wu Y, Sun J, Niu X, Gao H
-**PMID:** 43008594  **DOI:** 10.1016/j.biomaterials.2026.124739
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43008594/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43109013/
 
