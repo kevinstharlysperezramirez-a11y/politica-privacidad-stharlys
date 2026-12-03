@@ -1,62 +1,112 @@
 # MEDICUS PRIME — Medical Intelligence Feed
 
-> Actualizado: **2026-12-02T11:41+00:00**
+> Actualizado: **2026-12-03T15:44+00:00**
 > Salida de vigilancia bibliográfica automatizada. Verifica siempre el artículo original antes de utilizar la evidencia clínicamente.
 
 ## ARTÍCULOS DETECTADOS
 
-### 1. The Efficacy and Safety of Dalfampridine on Cognition and Fatigue in People With Multiple Sclerosis: A Systematic Review and Meta-Analysis.
-**Área:** Inmunología y reumatología
-**Fecha:** 2027
-**Revista:** International journal of MS care
-**Tipo:** Journal Article
-**Autores:** Halabi MH, Alromayan R, Almutairi M, Alasmari H, AlGhamdi MA, Makkawi S
-**PMID:** 42974622  **DOI:** 10.7224/1537-2073.2026-004
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42974622/
-
-### 2. Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach From the Writing Committee of the American Society for Apheresis: The Tenth Special Issue.
-**Área:** Inmunología y reumatología
-**Fecha:** 2026-09-01
-**Revista:** J Clin Apher
+### 1. Gender differences in the effects of economic inequality on mental conditions: a multivariate meta-analysis of Gini index and relative income position in high-income OECD countries.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-09-03
+**Revista:** Front Psychiatry
 **Tipo:** No especificado
-**Autores:** Zantek ND, Alquist CR, Hofmann JC, Klingel R, Levenbrown Y, Onwuemene OA, Patidar G, Patriquin CJ, Raval JS, Sanchez AP, Schneiderman J, Tanhehco YC, Connelly-Smith L.
-**PMID:** 42747330  **DOI:** 10.1002/jca.70141
+**Autores:** Kalinowski O, Rössler W.
+**PMID:** 42756354  **DOI:** 10.3389/fpsyt.2026.1835495
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42747330/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42756354/
 
-### 3. Maternal and perinatal outcomes across elevated sFlt-1/PlGF ratio categories in suspected preeclampsia: a multicenter retrospective cohort.
-**Área:** Pediatría y neonatología
-**Fecha:** 2027
-**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
-**Tipo:** Journal Article, Multicenter Study
-**Autores:** Tack J, Collinot H, Attali I, Thierry G, Munaut C, Chantraine F, Tsatsaris V
-**PMID:** 43113388  **DOI:** 10.1080/14767058.2026.2751290
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43113388/
+### 2. Real-World Effectiveness of International Border Health Interventions in Mitigating the Spread of SARS-CoV-2 During the First Years of the COVID-19 Pandemic, 2020-2023: A Systematic Review.
+**Área:** Epidemiología, salud pública y prevención
+**Fecha:** 2026-10-28
+**Revista:** Health Secur
+**Tipo:** No especificado
+**Autores:** Shearer E, Roy SC, Ahmed F, Wuyke G, Edelson PJ, Palo M, Gearhart S, Warren K, Akinkugbe O, Ramirez M, Zviedrite N, Alvarado-Ramy F, Brown C, Gertz AM.
+**PMID:** 42952153  **DOI:** 10.1177/23265094261492166
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42952153/
 
-### 4. Mental Health Characteristics, Referral Reasons, and Service Engagement Among Court-Referred Youth: A Four-Year Cohort Study.
-**Área:** Pediatría y neonatología
+### 3. Underwater Endoscopic Mucosal Resection for Serrated Lesions: A Systematic Review and Single-Arm Meta-Analysis.
+**Área:** Medicina basada en evidencia e investigación clínica
 **Fecha:** 2027
-**Revista:** Journal of child & adolescent trauma
+**Revista:** DEN open
 **Tipo:** Journal Article
-**Autores:** Sivritaş S, Berk Akbaş AZ, Barin Akbolat GG, Perdahlı Fiş N
-**PMID:** 43106925  **DOI:** 10.1007/s40653-026-01000-3
+**Autores:** Almeida R, Santo P, Souza M, Nobre R, Safatle-Ribeiro AV, Maluf-Filho F, Lenz L
+**PMID:** 43095626  **DOI:** 10.1002/deo2.70441
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106925/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43095626/
 
-### 5. Real-world impact and effectiveness of universal respiratory syncytial virus vaccination during pregnancy on infant hospitalisations in Buenos Aires: a multicentre retrospective cohort study across two consecutive seasons (2024-2025).
-**Área:** Ginecología y obstetricia
+### 4. Effects of exercise interventions on craving in people with substance use disorders: A systematic review and meta-analysis.
+**Área:** Medicina basada en evidencia e investigación clínica
 **Fecha:** 2027
-**Revista:** Lancet regional health. Americas
-**Tipo:** Journal Article
-**Autores:** Dvorkin J, Parada D, Razzini JL, Crespi MS, Guiñazú GG, Merlino R, Palau J, Pichinenda M
-**PMID:** 43106016  **DOI:** 10.1016/j.lana.2026.101710
+**Revista:** Addictive behaviors
+**Tipo:** Journal Article, Systematic Review, Meta-Analysis, Review
+**Autores:** You Y, Zeng S, Liu F, Chen J
+**PMID:** 43098025  **DOI:** 10.1016/j.addbeh.2026.108918
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106016/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43098025/
 
-### 6. Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.
-**Área:** Oncología e inmunoterapia
+### 5. Efficacy of Digital Health Interventions for Insomnia: Systematic Review and Meta-Analysis of Randomized Controlled Trials.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2026-11-13
+**Revista:** J Med Internet Res
+**Tipo:** No especificado
+**Autores:** Gao S, Zhang B, Li X.
+**PMID:** 43024947  **DOI:** 10.2196/90905
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43024947/
+
+### 6. Once-weekly versus once-daily basal insulin in adults with type 2 diabetes: a systematic review and meta-analysis of randomized trials.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2026-11-12
+**Revista:** Front Endocrinol (Lausanne)
+**Tipo:** No especificado
+**Autores:** Sayed MS, Kandeel M, Gadelmawla AF, Benderdour Z, Binashikhbubkr NK, Gebaly DM, Mahmoud M, Mahmoud S, Khalil DM, Abdelazeem B, Di Franco A, Caldonazo T.
+**PMID:** 43100988  **DOI:** 10.3389/fendo.2026.1908546
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43100988/
+
+### 7. Biological Variability and Biomedical Innovation in Personalized Orthodontics: A Systematic Review with Narrative Synthesis.
+**Área:** Inteligencia artificial y tecnología médica
+**Fecha:** 2026-10-09
+**Revista:** J Clin Med
+**Tipo:** No especificado
+**Autores:** La Rosa S, Leonardi R, D'Antò V, Ragusa R, Isola G, Polizzi A.
+**PMID:** 42941283  **DOI:** 10.3390/jcm15207767
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42941283/
+
+### 8. H-shaped sponge positioner prevents pressure injuries during prolonged prone ventilation in acute respiratory distress syndrome: a single-center, open-label, randomized controlled trial.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2027 Mar-Apr 01
+**Revista:** Medical gas research
+**Tipo:** Journal Article, Randomized Controlled Trial
+**Autores:** Wang Y, Liu J, Chen S, Tian S, Hu S, Tang B, Zeng L, Luo L
+**PMID:** 43062006  **DOI:** 10.4103/mgr.MEDGASRES-D-25-00150
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43062006/
+
+### 9. A randomized controlled trial of behavioral activation for depression: Evaluating the role of treatment processes, homework, and in-session motor experiments.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2027
+**Revista:** Journal of behavior therapy and experimental psychiatry
+**Tipo:** Journal Article, Randomized Controlled Trial
+**Autores:** O'Toole MS, Ramsdal NB, Michalak J, Mennin DS, Christensen KS, Elkjær E, Mikkelsen MB
+**PMID:** 43038898  **DOI:** 10.1016/j.jbtep.2026.102143
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43038898/
+
+### 10. Identifying moderators and characterizing responder subgroups of complementary and integrative health treatment among active-duty service members with chronic pain: A secondary analysis of a quasi-experimental cohort study using a causal forest approach.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2027
+**Revista:** International journal of nursing studies advances
+**Tipo:** Journal Article
+**Autores:** Shimada S, Wi D, Flynn DM, Park C, Shiba K, Ledesma S, Snow TJ, McQuinn HM
+**PMID:** 43107336  **DOI:** 10.1016/j.ijnsa.2026.100747
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43107336/
+
+### 11. Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.
+**Área:** Epidemiología, salud pública y prevención
 **Fecha:** 2027
 **Revista:** In vitro models
 **Tipo:** Journal Article, Review
@@ -65,8 +115,8 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43061281/
 
-### 7. Next-generation anti-obesity drugs: emerging molecular targets and translational opportunities.
-**Área:** Cirugía, trauma y ortopedia
+### 12. Next-generation anti-obesity drugs: emerging molecular targets and translational opportunities.
+**Área:** Inteligencia artificial y tecnología médica
 **Fecha:** 2027
 **Revista:** Journal of diabetes and metabolic disorders
 **Tipo:** Journal Article, Review
@@ -75,8 +125,98 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43065563/
 
-### 8. Breast cancer cell motility speed measurement using in vitro assays: a systematic scoping review of current knowledge.
-**Área:** Oncología e inmunoterapia
+### 13. Next-generation hyphenated analytical technologies in natural product research: From high-resolution separation and structural elucidation to dereplication, metabolomics and drug discovery.
+**Área:** Inteligencia artificial y tecnología médica
+**Fecha:** 2027
+**Revista:** Talanta
+**Tipo:** Journal Article, Review
+**Autores:** Dar AA, Mukhtar M, Shameem SA, Singh N
+**PMID:** 43008372  **DOI:** 10.1016/j.talanta.2026.130918
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43008372/
+
+### 14. Artificial Intelligence in Cataract Care: A Narrative Review of Evidence Maturity and Clinical Readiness.
+**Área:** Inteligencia artificial y tecnología médica
+**Fecha:** 2026-11-01
+**Revista:** J Ophthalmol
+**Tipo:** No especificado
+**Autores:** Jukić A, Pavan J, Žužul RK, Ivančić BĐ, Jukić T.
+**PMID:** 42973764  **DOI:** 10.1155/joph/8100180
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42973764/
+
+### 15. Development and Implementation of an Inpatient Smoking Cessation Counselling Pathway for Patients With Stroke: A Quality Improvement Study.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2027
+**Revista:** Neurology. Clinical practice
+**Tipo:** Journal Article
+**Autores:** Pahwa A, Chaggar G, Ghosh SM, Kate MP
+**PMID:** 43125578  **DOI:** 10.1212/CPJ.0000000000200682
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43125578/
+
+### 16. Head-mounted virtual reality for hospitalised patient education: A scoping review.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2027
+**Revista:** International journal of nursing studies advances
+**Tipo:** Journal Article, Review
+**Autores:** Chu Y, Liang R, Zhang H, Li Q, Yan X, Fan D, Liu H, Wang L
+**PMID:** 43116125  **DOI:** 10.1016/j.ijnsa.2026.100756
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43116125/
+
+### 17. Patient Journey Mapping in Mental Disorders: A Scoping Review.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-10-01
+**Revista:** Int J Ment Health Nurs
+**Tipo:** No especificado
+**Autores:** Wu J, Feng X, Huang F, Zhu K, Ding W, Yuan Q.
+**PMID:** 42742402  **DOI:** 10.1111/inm.70356
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42742402/
+
+### 18. The impact of artificial general intelligence on mental health (a systematic narrative review).
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-09-03
+**Revista:** Discov Ment Health
+**Tipo:** No especificado
+**Autores:** Moya CC, Rodríguez EQ.
+**PMID:** 43097297  **DOI:** 10.1007/s44192-026-00589-z
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43097297/
+
+### 19. Mental disorders in the Black population: a scoping review.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-09-03
+**Revista:** Front Public Health
+**Tipo:** No especificado
+**Autores:** Silva RS, Rodrigues YS, de Souza ES, da Silva BP, de Souza LFD, Reis IH, de Morais E Oliveira AP, Mendes DF, Rosa PLFS.
+**PMID:** 42755423  **DOI:** 10.3389/fpubh.2026.1903601
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42755423/
+
+### 20. Consent for intensive care research involving adults who lack decision-making capacity: A jurisdictional analysis of Australia's fragmented framework.
+**Área:** Urgencias, cuidados críticos y sepsis
+**Fecha:** 2027
+**Revista:** Critical care and resuscitation : journal of the Australasian Academy of Critical Care Medicine
+**Tipo:** Journal Article, Review
+**Autores:** Bihari S, Galluccio S, McIntyre J, Plummer M, Nair P, Saxena M, Buhr H, Neto AS
+**PMID:** 43068288  **DOI:** 10.1016/j.ccrj.2026.100230
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43068288/
+
+### 21. Kidney effects of inhaled nitric oxide in critically ill patients: from pathophysiological considerations to clinical implications.
+**Área:** Urgencias, cuidados críticos y sepsis
+**Fecha:** 2027 Mar-Apr 01
+**Revista:** Medical gas research
+**Tipo:** Journal Article, Review
+**Autores:** Robert A, Gonze A, Bulpa P, Hauquiert B
+**PMID:** 43061996  **DOI:** 10.4103/mgr.MEDGASRES-D-26-00116
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43061996/
+
+### 22. Breast cancer cell motility speed measurement using in vitro assays: a systematic scoping review of current knowledge.
+**Área:** Epidemiología, salud pública y prevención
 **Fecha:** 2027
 **Revista:** In vitro models
 **Tipo:** Journal Article, Review
@@ -85,223 +225,83 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43080406/
 
-### 9. Art making and chronic pain in older adults: Development of a conceptual framework through a narrative review.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** International journal of nursing studies advances
-**Tipo:** Journal Article, Review
-**Autores:** Kim KS, Baldus CM, Buck HG
-**PMID:** 43107341  **DOI:** 10.1016/j.ijnsa.2026.100737
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43107341/
-
-### 10. Engineering copper homeostasis for microenvironment-adaptive therapy in inflammation-driven disorders.
-**Área:** Inmunología y reumatología
-**Fecha:** 2027
-**Revista:** Bioactive materials
-**Tipo:** Journal Article, Review
-**Autores:** Ding F, Liu J, Liu M, Huang H, Tang H, Zhong J, Liu C, Liu Z
-**PMID:** 43034570  **DOI:** 10.1016/j.bioactmat.2026.09.047
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43034570/
-
-### 11. The newborn value proposition: neonatal intensive care, equity, and human capital in US Health Policy.
-**Área:** Pediatría y neonatología
-**Fecha:** 2027
-**Revista:** Lancet regional health. Americas
-**Tipo:** Journal Article, Review
-**Autores:** Vidavalur R, Bhandari V
-**PMID:** 43105845  **DOI:** 10.1016/j.lana.2026.101709
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43105845/
-
-### 12. Parenthood in US Medical Training Across Specialty Groups: Scoping Review.
-**Área:** Ginecología y obstetricia
-**Fecha:** 2026-07-02
-**Revista:** JMIR Med Educ
+### 23. Post-licensure Safety of the Live-Attenuated Chikungunya Vaccine in Older Adults: An Integrative Review With Implications for Brazil.
+**Área:** Epidemiología, salud pública y prevención
+**Fecha:** 2026-11-18
+**Revista:** Cureus
 **Tipo:** No especificado
-**Autores:** Santiago Delgado ZM, Vaughan EM, Jones ME, Jones F, Bridwell D, Porterfield LR.
-**PMID:** 42390261  **DOI:** 10.2196/87284
+**Autores:** De Sá ME, Braz Machado L, Bertiê Silvestrini H, Binotto Bauer R, Correa Artero E, Coachman Hollenstein G, Carrijo Pires L, Van der Ven I, Kavahara Yoshida B, Gomes Castelo Branco B, Pacheco Dirane V.
+**PMID:** 43055002  **DOI:** 10.7759/cureus.119891
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42390261/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43055002/
 
-### 13. Defecation fear after anorectal surgery: A theory-informed integrative review of mechanisms, assessment and nursing interventions.
-**Área:** Cirugía, trauma y ortopedia
-**Fecha:** 2027
-**Revista:** International journal of nursing studies advances
-**Tipo:** Journal Article, Review
-**Autores:** Zheng R, Cai Y, Qin Q, Huang S
-**PMID:** 43116106  **DOI:** 10.1016/j.ijnsa.2026.100758
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43116106/
-
-### 14. Spatial bridges of hierarchical scaffolds orchestrate MSCs/SCs interaction for bone regeneration.
-**Área:** Inmunología y reumatología
-**Fecha:** 2027
-**Revista:** Biomaterials
-**Tipo:** Journal Article
-**Autores:** Zhao Z, Zhang H, Liao Z, Huang J, Chang J, Wu C
-**PMID:** 43003067  **DOI:** 10.1016/j.biomaterials.2026.124756
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43003067/
-
-### 15. Dynamical mechanisms of pathological phase-amplitude coupling in a network comprising subthalamic and two types of globus pallidus neurons.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Cognitive neurodynamics
-**Tipo:** Journal Article
-**Autores:** Yang J, Shi X, Wang L
-**PMID:** 43067910  **DOI:** 10.1007/s11571-026-10606-0
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43067910/
-
-### 16. Comparative effects of Etanercept and Tocilizumab on skeletal muscle fibers in aged zebrafish.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Journal of diabetes and metabolic disorders
-**Tipo:** Journal Article
-**Autores:** Abbaspour F, Shokrpoor S, Delgarm A, Razi F, Heshmat R, Mohammadi H, Shafiee G
-**PMID:** 43094861  **DOI:** 10.1007/s40200-026-02134-9
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43094861/
-
-### 17. Circulating LRG1 in heart failure: association with type 2 diabetes and antidiabetic therapy class.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Journal of diabetes and metabolic disorders
-**Tipo:** Journal Article
-**Autores:** Alrosan K, Odeh M, Alqudah A, Abudalo R, Qnais E
-**PMID:** 43061285  **DOI:** 10.1007/s40200-026-02132-x
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43061285/
-
-### 18. World Congress on Osteoporosis, Osteoarthritis and Musculoskeletal Diseases (WCO-IOF-ESCEO 2026).
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2026-11-20
-**Revista:** Aging Clin Exp Res
+### 24. Epidemiological and Clinical Features of Clade Ib Mpox Virus Infection in African Countries and Non-Endemic Contexts: A Narrative Review.
+**Área:** Epidemiología, salud pública y prevención
+**Fecha:** 2026-11-05
+**Revista:** Pathogens
 **Tipo:** No especificado
-**Autores:** No disponible
-**PMID:** 43064873  **DOI:** 10.1007/s40520-026-03479-0
+**Autores:** Basilico M, Giacomelli A, Casalini G, Rizzo A, Poloni A, Antinori S.
+**PMID:** 43093063  **DOI:** 10.3390/pathogens15111158
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43064873/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43093063/
 
-### 19. Smart nanomedicine for lung cancer: Overcoming drug resistance and therapeutic barriers through targeted delivery, phototherapy, and theranostics.
-**Área:** Oncología e inmunoterapia
+### 25. Epidemiology, co-infection and risk factors of major poultry respiratory pathogens in North Africa: A narrative review (2000-2025).
+**Área:** Epidemiología, salud pública y prevención
 **Fecha:** 2026-11-03
-**Revista:** Int J Pharm X
+**Revista:** Poult Sci
 **Tipo:** No especificado
-**Autores:** Colaco V, Gupta A, Jadhav SR, Rajora AD, Saha M, Adile S, Roy AA, Soman S, Moorkoth S, Datta D, Mutalik S, Prajapati BG, Kudarha R, Dhas N.
-**PMID:** 43032665  **DOI:** 10.1016/j.ijpx.2026.100701
+**Autores:** Diop DOM, Fellahi S.
+**PMID:** 43067227  **DOI:** 10.1016/j.psj.2026.108082
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43032665/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43067227/
 
-### 20. Immune Resistance and Anti-Tumor Immunity in the Ovarian Tumor Microenvironment.
-**Área:** Oncología e inmunoterapia
+### 26. Assessing policy readiness for climate-informed infectious disease early warning systems in Vietnam: a scoping review and stakeholder consultation.
+**Área:** Epidemiología, salud pública y prevención
 **Fecha:** 2026-11-03
-**Revista:** Cells
+**Revista:** Glob Health Action
 **Tipo:** No especificado
-**Autores:** Stiff PJ, Czerlanis CM, Potkul RK, Small W, Drakes ML.
-**PMID:** 43027361  **DOI:** 10.3390/cells15212004
+**Autores:** Pham CT, Nguyen HT, Le HHTC, Bui V, Phung H, Phung D, Chu C.
+**PMID:** 42974928  **DOI:** 10.1080/16549716.2026.2757958
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43027361/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42974928/
 
-### 21. Selective Immune Clearance and Lung Repair in Pulmonary Fibrosis.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2026-11-03
-**Revista:** Biology (Basel)
-**Tipo:** No especificado
-**Autores:** Sima M, Fang Z, Liu J, Cui Y, Liu Y, Liu J, Bi Y, Yue D.
-**PMID:** 43027002  **DOI:** 10.3390/biology15211991
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43027002/
-
-### 22. A testable framework integrates platelet engineering and injectable hydrogels with CAR T cells for localized treatment of microscopic residual disease after breast cancer surgery.
-**Área:** Oncología e inmunoterapia
+### 27. The role of animals in the epidemiology and pathogenesis of severe fever with thrombocytopenia syndrome (SFTS): a scoping review.
+**Área:** Epidemiología, salud pública y prevención
 **Fecha:** 2026-11-02
-**Revista:** Discov Nano
+**Revista:** Infect Dis Poverty
 **Tipo:** No especificado
-**Autores:** Heydari F, Alqassimi MS, Mansuri N, Derakhshani M, Hamblin MR, Naghinezhad J.
-**PMID:** 42970186  **DOI:** 10.1186/s11671-026-05095-3
+**Autores:** Li J, Hu Z, Tong H, Mustehsan S, Mukhtar MU, Sulaimon N, El Shanawany EE, Bayasgalan C, Hu Z, Duan L, Guo Z, Chen M, Hu W, Zhou X, Feng X.
+**PMID:** 42968132  **DOI:** 10.1186/s40249-026-01505-x
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42970186/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42968132/
 
-### 23. The microbiome and brain metastasis in non-small cell lung cancer: A graded appraisal and a framework for prevention-oriented research.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2026-11-01
-**Revista:** Clin Transl Med
-**Tipo:** No especificado
-**Autores:** Liang L, Hu F, Wang X, Tang C, Wang C, Jiang G, Zhao C, Zhang Y, Li C.
-**PMID:** 42967594  **DOI:** 10.1002/ctm2.70862
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42967594/
-
-### 24. Mortality patterns over two decades in U.S. adults with both diabetes and hypothyroidism: a retrospective analysis.
-**Área:** Inmunología y reumatología
+### 28. Understanding diabetes through social determinants of health: An umbrella review in the Eastern Mediterranean Region.
+**Área:** Medicina basada en evidencia e investigación clínica
 **Fecha:** 2027
 **Revista:** Journal of diabetes and metabolic disorders
-**Tipo:** Journal Article
-**Autores:** Shahab SH, Naqvi SM, Hassan T, Umair E, Ahmed M, Hameem MZ, Khan AU, Ghani MZ
-**PMID:** 43094797  **DOI:** 10.1007/s40200-026-02130-z
+**Tipo:** Journal Article, Review
+**Autores:** Jafarzadeh J, Mohamadi E, Namazi N, Yaftian F, Mostafavi H, Noorimotlagh Z, Bakhtiari A, Olyaeemanesh A
+**PMID:** 43065792  **DOI:** 10.1007/s40200-026-02131-y
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43094797/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43065792/
 
-### 25. Engineered microorganisms drive local metabolic reprogramming to Re-educate systemic immunity.
-**Área:** Inmunología y reumatología
-**Fecha:** 2027
-**Revista:** Bioactive materials
-**Tipo:** Journal Article
-**Autores:** Ma Y, Yang Y, Yu Z, Jin M, Jin Y, Wang J, Wang H, Zhao Q
-**PMID:** 43060751  **DOI:** 10.1016/j.bioactmat.2026.11.004
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43060751/
-
-### 26. Inflammation-targeted delivery of dexamethasone via anti-inflammatory p-coumaric acid polymer nanocarrier for combined therapy of rheumatoid arthritis with high biosafety.
-**Área:** Inmunología y reumatología
-**Fecha:** 2027
-**Revista:** Biomaterials
-**Tipo:** Journal Article
-**Autores:** Wang L, Dai C, Li M, You X, Lan X, Zhang H, Wang J, Wu J
-**PMID:** 43044511  **DOI:** 10.1016/j.biomaterials.2026.124765
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43044511/
-
-### 27. ESICM LIVES 2026.
-**Área:** Inmunología y reumatología
-**Fecha:** 2026-10-09
-**Revista:** Intensive Care Med Exp
+### 29. Implementation Strategies for Digital Nursing Technologies in Home Care: Scoping Review.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2026-11-20
+**Revista:** J Med Internet Res
 **Tipo:** No especificado
-**Autores:** No disponible
-**PMID:** 42855639  **DOI:** 10.1186/s40635-026-00962-w
+**Autores:** Katzmarzyk-Sauerwald D, Holle D, Dukuray M, Klawunn R, Schmeer-Oetjen R, Amelung V.
+**PMID:** 43070273  **DOI:** 10.2196/94803
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42855639/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43070273/
 
-### 28. Discovery of Post-Translationally Modified Epitopes in Autoimmunity: Someone Has to Fish so Everyone Can Eat.
-**Área:** Inmunología y reumatología
-**Fecha:** 2026-10-01
-**Revista:** Immunol Rev
+### 30. A Fine-Tuned Large Language Model Workflow to Support Risk of Bias Assessment: Development, External Validation, and Reviewer Verification Study.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2026-11-13
+**Revista:** J Med Internet Res
 **Tipo:** No especificado
-**Autores:** Arshad S, Cameron BM, Joglekar AV.
-**PMID:** 42802417  **DOI:** 10.1111/imr.70179
+**Autores:** Li Y, Chen J, Liang L, Geng X, Wang G, Geng J.
+**PMID:** 43024796  **DOI:** 10.2196/108001
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42802417/
-
-### 29. Proceedings of the 33rd European Paediatric Rheumatology Congress.
-**Área:** Inmunología y reumatología
-**Fecha:** 2026-09-16
-**Revista:** Pediatr Rheumatol Online J
-**Tipo:** No especificado
-**Autores:** No disponible
-**PMID:** 42750029  **DOI:** 10.1186/s12969-026-01260-1
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42750029/
-
-### 30. Abstracts of the 19th International Congress on Neuromuscular Diseases 7th – 11th July 2026
-**Área:** Inmunología y reumatología
-**Fecha:** 2026-06-14
-**Revista:** Journal of neuromuscular diseases
-**Tipo:** No especificado
-**Autores:** No disponible
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43024796/
 
