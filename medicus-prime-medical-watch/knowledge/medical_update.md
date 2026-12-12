@@ -1,297 +1,307 @@
 # MEDICUS PRIME — Medical Intelligence Feed
 
-> Actualizado: **2026-12-11T06:27+00:00**
+> Actualizado: **2026-12-12T06:26+00:00**
 > Salida de vigilancia bibliográfica automatizada. Verifica siempre el artículo original antes de utilizar la evidencia clínicamente.
 
 ## ARTÍCULOS DETECTADOS
 
-### 1. Omitting compressive chest fixation after chest tube removal delivers benefits for patients undergoing uniportal video-assisted thoracoscopic lobectomy: A multi-centre, prospective, randomized controlled trial.
-**Área:** Oncología e inmunoterapia
+### 1. Biologic Therapies in Autoimmune Hepatitis: A Descriptive Systematic Review.
+**Área:** Inmunología y reumatología
 **Fecha:** 2027
-**Revista:** International journal of nursing studies advances
-**Tipo:** Journal Article
-**Autores:** Lin M, Ou Y, Yin H, Zhou Y, Hu Y, Jiao H, Wang H, Yang L
-**PMID:** 43140867  **DOI:** 10.1016/j.ijnsa.2026.100759
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43140867/
-
-### 2. Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** In vitro models
+**Revista:** Journal of clinical and experimental hepatology
 **Tipo:** Journal Article, Review
-**Autores:** Venkataramaiah C
-**PMID:** 43061281  **DOI:** 10.1007/s44164-026-00162-6
+**Autores:** Mehtani R, Giri S, Vats K, Praharaj DL, Duseja A, Taneja S
+**PMID:** 43169549  **DOI:** 10.1016/j.jceh.2026.103700
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43061281/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43169549/
 
-### 3. EEG in immune effector cell-associated neurotoxicity syndrome after CAR T-cell therapy: Risk stratification and clinical applications.
-**Área:** Oncología e inmunoterapia
+### 2. Ophthalmic artery Doppler in the postpartum period after hypertensive disorders of pregnancy: a systematic review.
+**Área:** Ginecología y obstetricia
 **Fecha:** 2027
-**Revista:** Clinical neurophysiology practice
-**Tipo:** Journal Article, Review
-**Autores:** Giulia L, Giovanni A, Maria L, Ilaria C, Vincenzo DL, Antonello G
-**PMID:** 43163840  **DOI:** 10.1016/j.cnp.2026.100527
+**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
+**Tipo:** Journal Article, Systematic Review
+**Autores:** Mappa I, Derme M, Ciolli P, Maruotti GM, D'Antonio F, Rizzo G
+**PMID:** 43146733  **DOI:** 10.1080/14767058.2026.2773898
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43163840/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43146733/
 
-### 4. Environmental microbial exposure as an under-measured exposome domain: Links to host microbiomes, immune regulation, and disease epidemiology.
-**Área:** Gastroenterología, hepatología y nutrición
-**Fecha:** 2027
-**Revista:** Journal of environmental health science & engineering
-**Tipo:** Journal Article, Review
-**Autores:** Parekh Y, Parmar V
-**PMID:** 43069764  **DOI:** 10.1007/s40201-026-01012-z
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43069764/
+### 3. Porphyromonas species in chronic disease: a systematic review of evidence beyond oral infection
+**Área:** Ginecología y obstetricia
+**Fecha:** 2026-12-03
+**Revista:** Front Microbiol
+**Tipo:** No especificado
+**Autores:** Bethel H, Angueira-Laureano A, Ameko D, Marco M, Walther-Antonio M.
+**PMID:** —  **DOI:** —
+**Fuente:** Europe PMC
+**Enlace:** —
 
-### 5. Temporal intermittent rhythmic delta activity: Definitions, clinical significance and brain generators - A narrative review.
-**Área:** Neurología, neurociencias y lesión del sistema nervioso
-**Fecha:** 2027
-**Revista:** Clinical neurophysiology practice
-**Tipo:** Journal Article, Review
-**Autores:** Misirocchi F, Sheybani L, Seeck M, Meletti S
-**PMID:** 43156445  **DOI:** 10.1016/j.cnp.2026.100526
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43156445/
+### 4. Pregnancy Outcomes in Women With Endometriosis: A Systematic Review and Meta-Analysis of Maternal and Neonatal Complications.
+**Área:** Ginecología y obstetricia
+**Fecha:** 2026-11-04
+**Revista:** Cureus
+**Tipo:** No especificado
+**Autores:** Prasad A, Bharti M, V M, Shah S, Goda JB, Somasekar S, Shukla AK.
+**PMID:** 43141653  **DOI:** 10.7759/cureus.119104
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43141653/
 
-### 6. Breast cancer cell motility speed measurement using in vitro assays: a systematic scoping review of current knowledge.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** In vitro models
-**Tipo:** Journal Article, Review
-**Autores:** Maran MM, Shelling AN, Wu Z, Laking G
-**PMID:** 43080406  **DOI:** 10.1007/s44164-026-00160-8
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43080406/
+### 5. Disparities in diabetes outcomes among individuals with and without mental disorders: a systematic review and meta-analysis
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-12-01
+**Revista:** EClinicalMedicine
+**Tipo:** No especificado
+**Autores:** Wagner E, Højlund M, Francia L, Pejčić A, Mortazavi M, Jäger I, Fiedorowicz J, Ernst Nielsen R, Holt R, Correll C, Cortese S, Firth J, Fusar-Poli P, Hartman C, Larsson H, De Giorgi R, Lindgren P, Manchia M, De Prisco M, Rubaiyat R, Skonieczna-Żydecka K, Marx W, Hasan A, Stubbs B, Taipale H, Vancampfort D, Veronese N, Vieta E, Gosling C, Solmi M.
+**PMID:** —  **DOI:** —
+**Fuente:** Europe PMC
+**Enlace:** —
 
-### 7. Association of retinal abnormalities and adverse cardiac events in patients with coronary artery disease and type 2 diabetes.
-**Área:** Endocrinología, metabolismo y obesidad
+### 6. Effect of soft Chinese martial arts on depressive symptoms among college students: a systematic review and meta-analysis.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-10-20
+**Revista:** Front Psychiatry
+**Tipo:** No especificado
+**Autores:** Shi L, Wang Q, Li W, Xie W.
+**PMID:** 42979354  **DOI:** 10.3389/fpsyt.2026.1850402
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42979354/
+
+### 7. Comparing mental health treatment outcomes for autistic and non-autistic people: a systematic review
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-10-13
+**Revista:** 
+**Tipo:** No especificado
+**Autores:** Griffiths JL, Elise F, Thompson J, Li S, Olive RR, Bhutta A, Liu W, Holden M, Mandiangu M, Baptiste D, Appleton R, Barnett P, Conneely M, Goldsmith L, Halvorsrud K, Lewis HK, Nyikavaranda P, Edbrooke-Childs J, Mandy W, Onwumere J, Totsika V, Trevillion K, Lloyd-Evans B, Simpson A, Johnson S.
+**PMID:** —  **DOI:** 10.64898/2026.10.08.26364831
+**Fuente:** Europe PMC
+**Enlace:** https://doi.org/10.64898/2026.10.08.26364831
+
+### 8. Chinese expert consensus on the clinical application of stromal vascular fraction combined with bone marrow flushing for osteonecrosis of the femoral head.
+**Área:** Cirugía, trauma y ortopedia
+**Fecha:** 2026-09-27
+**Revista:** J Orthop Translat
+**Tipo:** No especificado
+**Autores:** Wang X, Zhang J, Cheng L, Peng J.
+**PMID:** 42835990  **DOI:** 10.1016/j.jot.2026.101192
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42835990/
+
+### 9. Association between short-term versus long-term public holidays and maternal and neonatal outcomes: a retrospective cohort study.
+**Área:** Pediatría y neonatología
 **Fecha:** 2027
-**Revista:** Scandinavian cardiovascular journal : SCJ
+**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article
-**Autores:** Qian HMK, Konttinen AKE, Holmström LTA, Wirkkala JPK, King ISE, Lepojärvi ES, Tulppo MP, Perkiömäki JS
-**PMID:** 43018112  **DOI:** 10.1080/14017431.2026.2748774
+**Autores:** Guan X, Zhou X, Lu X, Zhong W, Pu L, Su S
+**PMID:** 43144928  **DOI:** 10.1080/14767058.2026.2766766
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43018112/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43144928/
 
-### 8. Diagnostic performance and optimal HOMA-IR Cut-off for identifying non-alcoholic fatty liver disease in non-diabetic adults.
-**Área:** Gastroenterología, hepatología y nutrición
+### 10. Motor difficulties and associated risk factors at 12 years in children born extremely preterm: a population-based cohort study.
+**Área:** Pediatría y neonatología
+**Fecha:** 2026-10-20
+**Revista:** Arch Dis Child
+**Tipo:** No especificado
+**Autores:** Örtqvist M, Padilla N, Montgomery C, Sävman K, Abrahamsson T, Farooqi A, Serenius F, Thorell LB, Ådén U.
+**PMID:** 42103362  **DOI:** 10.1136/archdischild-2025-329687
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42103362/
+
+### 11. Letter of Thanks for UEG Week 2026 Reviewers
+**Área:** Pediatría y neonatología
+**Fecha:** 2026-11-01
+**Revista:** United European Gastroenterol J
+**Tipo:** No especificado
+**Autores:** No disponible
+**PMID:** —  **DOI:** —
+**Fuente:** Europe PMC
+**Enlace:** —
+
+### 12. The Effect of Vitamins During Pregnancy on Pregnancy and Assisted Reproduction Outcomes: An Umbrella Review.
+**Área:** Ginecología y obstetricia
+**Fecha:** 2026-10-29
+**Revista:** J Clin Med
+**Tipo:** No especificado
+**Autores:** Zhang Y, Liu H, Qin L, Gao R.
+**PMID:** 43030578  **DOI:** 10.3390/jcm15218434
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43030578/
+
+### 13. Uncovering the dark side of the moon: a scoping review on ADHD and behavioral addictive disorders in women.
+**Área:** Cirugía, trauma y ortopedia
 **Fecha:** 2027
-**Revista:** Journal of diabetes and metabolic disorders
+**Revista:** Addictive behaviors reports
+**Tipo:** Journal Article, Review
+**Autores:** Akiki G, Chamoun M, Stanojlovic S, Amoussou JR, Maccaferri G, Khazaal Y
+**PMID:** 43150981  **DOI:** 10.1016/j.abrep.2026.100767
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43150981/
+
+### 14. Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-11-27
+**Revista:** JMIR Ment Health
+**Tipo:** No especificado
+**Autores:** Babaei R, Cheng S, Li D, Cao J, Zhao S.
+**PMID:** 43115015  **DOI:** 10.2196/101785
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43115015/
+
+### 15. A novel multi-attention and time-frequency fusion network for EEG-based depression severity classification.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2027
+**Revista:** Cognitive neurodynamics
 **Tipo:** Journal Article
-**Autores:** Ravanshad S, Ansari N, Khorasani ZM, Namdar AB, Emadzadeh M, Mehrad-Majd H
-**PMID:** 43162964  **DOI:** 10.1007/s40200-026-02142-9
+**Autores:** Hu Y, Lu J, Zhang Z, Xi X, Gao Y
+**PMID:** 43128652  **DOI:** 10.1007/s11571-026-10597-y
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43162964/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43128652/
 
-### 9. Nutrient self-satisfied probiotics-encapsulated microbeads for synergistic therapy of colitis.
-**Área:** Gastroenterología, hepatología y nutrición
+### 16. Systemic sclerosis meets pregnancy: interstitial lung disease leading to cesarean delivery-a case report.
+**Área:** Inmunología y reumatología
 **Fecha:** 2027
-**Revista:** Bioactive materials
-**Tipo:** Journal Article
-**Autores:** Miao W, Jiang Y, Jiang Z, Wang ZH, Xu KF, Yang Z, Xiao H, Wu FG
-**PMID:** 43141766  **DOI:** 10.1016/j.bioactmat.2026.08.056
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43141766/
-
-### 10. Inflammatory bowel disease derived heme promotes Desulfovibrio piger corrosion of 304 stainless steel via enhanced extracellular electron transfer.
-**Área:** Gastroenterología, hepatología y nutrición
-**Fecha:** 2027
-**Revista:** Bioelectrochemistry (Amsterdam, Netherlands)
-**Tipo:** Journal Article
-**Autores:** Dong X, Song Z, Zhang X, Chen Y, Zhang M, Zhang Z, Ren W, Wang X
-**PMID:** 43077771  **DOI:** 10.1016/j.bioelechem.2026.109510
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43077771/
-
-### 11. Variants in interferon λ are associated with infantile-onset inflammatory bowel disease.
-**Área:** Gastroenterología, hepatología y nutrición
-**Fecha:** 2027
-**Revista:** The Journal of experimental medicine
+**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article, Case Reports
-**Autores:** Ouahed JD, Boehmer D, Broggi A, Zhou J, Mundi Y, Glick A, Keser Y, Bugda Gwilt K
-**PMID:** 43117342  **DOI:** 10.1084/jem.20242369
+**Autores:** Irianti S, Nisa AS, Hamijoyo L, Mawarsari TP, Batubara NH
+**PMID:** 43154826  **DOI:** 10.1080/14767058.2026.2772267
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43117342/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43154826/
 
-### 12. Effects of aging and high-fat diet on hepatic fatty acid composition and delta-6 desaturase activity in male mice.
-**Área:** Gastroenterología, hepatología y nutrición
-**Fecha:** 2027
-**Revista:** Molecular and cellular endocrinology
-**Tipo:** Journal Article
-**Autores:** Kobylnik G, Clavet MJ, Gonzalez-Soto M, Heydarinasab R, McTavish PV, Mosavari N, Shanmuganathan K, Trivieri I
-**PMID:** 43035143  **DOI:** 10.1016/j.mce.2026.112948
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43035143/
-
-### 13. Protective effect of curcuma longa, allium sativum and syzygium cumini on diabetic nephropathy in streptozotocin-induced diabetes in wistar rats.
-**Área:** Nefrología y urología
+### 17. Assessing FRAX-estimated fracture risk in sarcopenic type 2 diabetes mellitus (T2DM) patients: A cross-sectional study in a tertiary care hospital.
+**Área:** Inmunología y reumatología
 **Fecha:** 2027
 **Revista:** Journal of diabetes and metabolic disorders
 **Tipo:** Journal Article
-**Autores:** Saifi A, Khan J, Hussain MS, Tomar S
-**PMID:** 43106895  **DOI:** 10.1007/s40200-026-02136-7
+**Autores:** Laoticharoen K, Adulkasem N, Phudphong P
+**PMID:** 43143917  **DOI:** 10.1007/s40200-026-02137-6
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106895/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43143917/
 
-### 14. The role of religious coping among hemodialysis patients: a cross-sectional path analysis.
-**Área:** Nefrología y urología
+### 18. Mortality patterns over two decades in U.S. adults with both diabetes and hypothyroidism: a retrospective analysis.
+**Área:** Inmunología y reumatología
 **Fecha:** 2027
-**Revista:** International journal of nursing studies advances
+**Revista:** Journal of diabetes and metabolic disorders
 **Tipo:** Journal Article
-**Autores:** Hanifi N, Karimi Z, Gheiasi SF, Amini K
-**PMID:** 43106833  **DOI:** 10.1016/j.ijnsa.2026.100750
+**Autores:** Shahab SH, Naqvi SM, Hassan T, Umair E, Ahmed M, Hameem MZ, Khan AU, Ghani MZ
+**PMID:** 43094797  **DOI:** 10.1007/s40200-026-02130-z
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43106833/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43094797/
 
-### 15. A drug-tethered, dynamically crosslinked hydrogel enabling programmable vascular remodeling in arteriovenous fistula.
-**Área:** Nefrología y urología
+### 19. Vitamin D3 LNP reprograms the injection site niche via a translation-recruitment relay for enhanced mRNA vaccines.
+**Área:** Inmunología y reumatología
 **Fecha:** 2027
 **Revista:** Bioactive materials
 **Tipo:** Journal Article
-**Autores:** Heo SE, Jung S, Lee WJ, Choi B, Oh Y, Park K, Hwang PT, Moon CH
-**PMID:** 43162551  **DOI:** 10.1016/j.bioactmat.2026.11.031
+**Autores:** Feng J, Cheng M, Dai Z, Chen Y, Yu X, Qi Y, Rong G, Yu P
+**PMID:** 43151999  **DOI:** 10.1016/j.bioactmat.2026.11.027
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43162551/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43151999/
 
-### 16. A lysosome-targeted NIR fluorescent probe with pKa regulation of the dye and a large stokes shift for visualizing ONOO- in living cells and zebrafish.
-**Área:** Nefrología y urología
+### 20. Engineered microorganisms drive local metabolic reprogramming to Re-educate systemic immunity.
+**Área:** Inmunología y reumatología
 **Fecha:** 2027
-**Revista:** Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy
+**Revista:** Bioactive materials
 **Tipo:** Journal Article
-**Autores:** Shen Y, Peng L, Zhang C, Zhou Z
-**PMID:** 43103046  **DOI:** 10.1016/j.saa.2026.129135
+**Autores:** Ma Y, Yang Y, Yu Z, Jin M, Jin Y, Wang J, Wang H, Zhao Q
+**PMID:** 43060751  **DOI:** 10.1016/j.bioactmat.2026.11.004
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43103046/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43060751/
 
-### 17. An exploratory pilot study of visceral osteopathic manipulations on hematology and blood biochemistry in the Selle Français horse.
-**Área:** Nefrología y urología
+### 21. Parental prenatal attachment and termination decisions after a fetal anomaly diagnosis.
+**Área:** Pediatría y neonatología
 **Fecha:** 2027
-**Revista:** Veterinary and animal science
+**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article
-**Autores:** Benoist L, Berthon N, Graindorge N
-**PMID:** 43152002  **DOI:** 10.1016/j.vas.2026.100970
+**Autores:** Borekci TB, Ince S, Yapar A, Al RA
+**PMID:** 43162025  **DOI:** 10.1080/14767058.2026.2772684
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43152002/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43162025/
 
-### 18. Renal replacement therapy and long-term survival after admission to intensive care with sepsis: A binational registry study.
-**Área:** Nefrología y urología
+### 22. Assessing the risk for fetal, perinatal, and neonatal complications after an elevated first trimester nuchal translucency ultrasound ≥95%ile and low risk NIPT in continuing pregnancies.
+**Área:** Pediatría y neonatología
 **Fecha:** 2027
-**Revista:** Critical care and resuscitation : journal of the Australasian Academy of Critical Care Medicine
+**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article
-**Autores:** Hole B, Secombe PJ, Bailey MJ, Plummer MP, Udy AA, Pilcher DV
-**PMID:** 43115867  **DOI:** 10.1016/j.ccrj.2026.100233
+**Autores:** Mazza G, Marlor E, Ajayi F, Chang J, Steller J
+**PMID:** 43154831  **DOI:** 10.1080/14767058.2026.2772719
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43115867/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43154831/
 
-### 19. Integrative analysis of MYBPC3 expression and circulating cMyBP-C reveals diagnostic significance in acute myocardial infarction.
-**Área:** Endocrinología, metabolismo y obesidad
+### 23. Pregnancy outcomes of 113 patients with pregnancy complicated with pulmonary hypertension.
+**Área:** Pediatría y neonatología
 **Fecha:** 2027
-**Revista:** Future science OA
+**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article
-**Autores:** Chen JH, Zhang SL, Wang C, Liu Y, Cai QQ, Wang Y, Chen HY, Lu H
-**PMID:** 43150676  **DOI:** 10.1080/20565623.2026.2702984
+**Autores:** Xie J, Wu Y, Wang S
+**PMID:** 43154822  **DOI:** 10.1080/14767058.2026.2758983
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43150676/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43154822/
 
-### 20. Assessment of biomedical hydrogels versus animal gingiva tissue: implications for engineered 3D gingival model.
-**Área:** Endocrinología, metabolismo y obesidad
+### 24. Gestational age, fetal Doppler and neonatal morbidity in early- and late-onset Delphi-defined fetal growth restriction.
+**Área:** Pediatría y neonatología
 **Fecha:** 2027
-**Revista:** In vitro models
+**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article
-**Autores:** AlFatlawi ZM, Alotaibi FF, Sharifulden NSAN, Aljaber MB, Barrios Silva LV, Huang M, D'Aiuto F, Chau DYS
-**PMID:** 43105124  **DOI:** 10.1007/s44164-026-00163-5
+**Autores:** Araújo CCD, Zamarian ACP, Mazzola JB, Guimarães BSB, Rossi LD, Drumond LG, Dittmer FP, Araujo Júnior E
+**PMID:** 43145890  **DOI:** 10.1080/14767058.2026.2775815
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43105124/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43145890/
 
-### 21. Integrated metabolic and enzyme engineering for high-level production of ergothioneine from xylose in Bacillus amyloliquefaciens.
-**Área:** Endocrinología, metabolismo y obesidad
-**Fecha:** 2027
-**Revista:** Synthetic and systems biotechnology
-**Tipo:** Journal Article
-**Autores:** Zhao Z, Song C, Niu Y, Zhai Z, Wei X
-**PMID:** 43163888  **DOI:** 10.1016/j.synbio.2026.11.005
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43163888/
+### 25. Society for Maternal-Fetal Medicine Special Statement: Guidance to reduce racial disparities in substance use screening and biological testing in pregnancy at the delivery admission.
+**Área:** Pediatría y neonatología
+**Fecha:** 2026-10-07
+**Revista:** Pregnancy (Hoboken)
+**Tipo:** No especificado
+**Autores:** Society for Maternal‐Fetal Medicine (SMFM), Cate JJM, Bauer ST, Chavan NR, Parrish M, Peterson J, Goffman D, Davidson C, SMFM Patient Safety and Quality Committee.
+**PMID:** 42851589  **DOI:** 10.1002/pmf2.70441
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42851589/
 
-### 22. Association of antidiabetic drugs with COVID-19 outcomes according to cardiovascular disease status: a propensity score-matched analysis.
-**Área:** Endocrinología, metabolismo y obesidad
-**Fecha:** 2027
-**Revista:** Journal of diabetes and metabolic disorders
-**Tipo:** Journal Article
-**Autores:** Saadat SH, Moradi A, Naeimi E, Hosseini MS, Moshkani Farahani M, Jonaidi Jafari N, Izadi M, Saadat A
-**PMID:** 43163143  **DOI:** 10.1007/s40200-026-02125-w
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43163143/
+### 26. Abstracts
+**Área:** Pediatría y neonatología
+**Fecha:** 2026-10-01
+**Revista:** JPGN Rep
+**Tipo:** No especificado
+**Autores:** No disponible
+**PMID:** —  **DOI:** —
+**Fuente:** Europe PMC
+**Enlace:** —
 
-### 23. Predicting type 2 diabetes in prediabetic individuals: a comparative analysis of fasting plasma glucose, the tyg index, and related metabolic indices.
-**Área:** Endocrinología, metabolismo y obesidad
-**Fecha:** 2027
-**Revista:** Journal of diabetes and metabolic disorders
-**Tipo:** Journal Article
-**Autores:** Rahimi Tanyani S, Khalili D, Namdari M, Sadeghi S, Azizi F, Hashemi Nazari SS
-**PMID:** 43162969  **DOI:** 10.1007/s40200-026-02143-8
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43162969/
+### 27. International Variations in the Use of Antimicrobials and Management of Sepsis: A Survey of 382 Neonatal Units in 12 Countries.
+**Área:** Pediatría y neonatología
+**Fecha:** 2026-09-29
+**Revista:** Neonatology
+**Tipo:** No especificado
+**Autores:** Seliga-Siwecka J, Romańska J, Lui K, Mussi-Pinhata MM, San Feliciano L, Lehtonen L, Helenius K, Vento M, Bassler D, Kusuda S, Biran V, Klinger G, Isayama T, Puglia M, Battin M, Norman M, Naver L, Adams M, Reichman B, Beltempo M, Shah PS.
+**PMID:** 42809485  **DOI:** 10.1159/neo/adsag014
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42809485/
 
-### 24. Patient-specific seizure onset zone localization from intracranial EEG using self-supervised pretraining.
-**Área:** Neurología, neurociencias y lesión del sistema nervioso
-**Fecha:** 2027
-**Revista:** Cognitive neurodynamics
-**Tipo:** Journal Article
-**Autores:** AbuKhalaf HY, Momani I, Al-Ghraibah A
-**PMID:** 43156841  **DOI:** 10.1007/s11571-026-10620-2
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43156841/
+### 28. Wealth-related inequality in effective coverage of postnatal newborn care in Tanzania; A decomposition analysis of the Tanzania Demographic and Health Survey, 2022.
+**Área:** Pediatría y neonatología
+**Fecha:** 2026-09-17
+**Revista:** PLoS One
+**Tipo:** No especificado
+**Autores:** Gebrekidan AY, Asgedom YS, Abebe M, Tebeje TM, Metkie KA, Degisew SM, Haile KE, Sertsewold SG, Kassie GA.
+**PMID:** 42752640  **DOI:** 10.1371/journal.pone.0358220
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42752640/
 
-### 25. Region-informed federated learning for cross-dataset EEG-based Parkinson's disease classification.
-**Área:** Neurología, neurociencias y lesión del sistema nervioso
+### 29. Association between presenting-twin termination and preterm delivery in dichorionic diamniotic twin pregnancies.
+**Área:** Ginecología y obstetricia
 **Fecha:** 2027
-**Revista:** Cognitive neurodynamics
+**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article
-**Autores:** Zhang M, Gu H, Chen H, Kärkkäinen T, Li X
-**PMID:** 43143892  **DOI:** 10.1007/s11571-026-10591-4
+**Autores:** Ji Q, Zhang L, Chen J, Zou G
+**PMID:** 43144883  **DOI:** 10.1080/14767058.2026.2761842
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43143892/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43144883/
 
-### 26. Why spatiotemporal dynamics alone cannot explain cognition and consciousness: toward an operational architectonics theory of brain-mind organization.
-**Área:** Neurología, neurociencias y lesión del sistema nervioso
-**Fecha:** 2027
-**Revista:** Cognitive neurodynamics
-**Tipo:** Journal Article
-**Autores:** Fingelkurts AA, Fingelkurts AA, Neves CFH
-**PMID:** 43135185  **DOI:** 10.1007/s11571-026-10616-y
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43135185/
-
-### 27. Convergent paths in exploring neuronal dynamics.
-**Área:** Neurología, neurociencias y lesión del sistema nervioso
-**Fecha:** 2027
-**Revista:** Cognitive neurodynamics
-**Tipo:** Journal Article
-**Autores:** Singer W
-**PMID:** 43109013  **DOI:** 10.1007/s11571-026-10608-y
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43109013/
-
-### 28. Cortical spreading depression on Riemannian 2-manifolds: eikonal-curvature analysis and sulcal trapping.
-**Área:** Neurología, neurociencias y lesión del sistema nervioso
-**Fecha:** 2027
-**Revista:** Cognitive neurodynamics
-**Tipo:** Journal Article
-**Autores:** Enver A, Tepe N, Sara MY, Dilekoz E, Bolay H
-**PMID:** 43069854  **DOI:** 10.1007/s11571-026-10605-1
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43069854/
-
-### 29. Dynamical mechanisms of pathological phase-amplitude coupling in a network comprising subthalamic and two types of globus pallidus neurons.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Cognitive neurodynamics
-**Tipo:** Journal Article
-**Autores:** Yang J, Shi X, Wang L
-**PMID:** 43067910  **DOI:** 10.1007/s11571-026-10606-0
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43067910/
+### 30. Outcomes of focused preconception education and counseling (FPEC) on preconception preparedness among premarital couples in Rwanda: A quasi-experimental pre-post study.
+**Área:** Ginecología y obstetricia
+**Fecha:** 2026-12-04
+**Revista:** PLoS One
+**Tipo:** No especificado
+**Autores:** Nsengiyumva R, Bazirete O, Uhawenimana TC, Gishoma D, Carlsson IM, Lee H, Lori JR.
+**PMID:** 43138271  **DOI:** 10.1371/journal.pone.0364098
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43138271/
 
