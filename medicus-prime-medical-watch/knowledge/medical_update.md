@@ -1,52 +1,12 @@
 # MEDICUS PRIME — Medical Intelligence Feed
 
-> Actualizado: **2026-12-13T05:08+00:00**
+> Actualizado: **2026-12-14T04:15+00:00**
 > Salida de vigilancia bibliográfica automatizada. Verifica siempre el artículo original antes de utilizar la evidencia clínicamente.
 
 ## ARTÍCULOS DETECTADOS
 
-### 1. The sepsis trial landscape: a domain-specific systematic review and meta-analysis of adult sepsis randomized controlled trials.
-**Área:** Urgencias, cuidados críticos y sepsis
-**Fecha:** 2026-11-17
-**Revista:** Crit Care
-**Tipo:** No especificado
-**Autores:** Premer C, Starahs M, Hare JM, Merchant RC.
-**PMID:** 43074020  **DOI:** 10.1186/s13054-026-06393-z
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43074020/
-
-### 2. Ophthalmic artery Doppler in the postpartum period after hypertensive disorders of pregnancy: a systematic review.
-**Área:** Epidemiología, salud pública y prevención
-**Fecha:** 2027
-**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
-**Tipo:** Journal Article, Systematic Review
-**Autores:** Mappa I, Derme M, Ciolli P, Maruotti GM, D'Antonio F, Rizzo G
-**PMID:** 43146733  **DOI:** 10.1080/14767058.2026.2773898
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43146733/
-
-### 3. Epidemiological patterns of typhoid and paratyphoid fever in Latin America: a systematic review.
-**Área:** Epidemiología, salud pública y prevención
-**Fecha:** 2026-11-26
-**Revista:** Glob Epidemiol
-**Tipo:** No especificado
-**Autores:** Rickett NY, Cardona RSB, Thwe TT, Dos Santos ARA, Sugimoto JD, Cho UJ, Park E, Marks F, Tadesse BT.
-**PMID:** 43169619  **DOI:** 10.1016/j.gloepi.2026.100301
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43169619/
-
-### 4. Nursing staff involvement in scheduling decisions in healthcare: A systematic review.
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2027
-**Revista:** International journal of nursing studies advances
-**Tipo:** Journal Article, Review
-**Autores:** Danielis M, Wynendaele H, Tasson L, Gottardo BA, Cosma R, Marin I, Veronese M
-**PMID:** 43141190  **DOI:** 10.1016/j.ijnsa.2026.100764
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43141190/
-
-### 5. Prevalence, serovar distribution, and antimicrobial resistance of Salmonella in aquatic products from China: A systematic review and meta-analysis.
-**Área:** Medicina basada en evidencia e investigación clínica
+### 1. Prevalence, serovar distribution, and antimicrobial resistance of Salmonella in aquatic products from China: A systematic review and meta-analysis.
+**Área:** Microbiología, infectología y resistencia antimicrobiana
 **Fecha:** 2027
 **Revista:** Food microbiology
 **Tipo:** Journal Article, Systematic Review, Meta-Analysis, Review
@@ -55,108 +15,18 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43149112/
 
-### 6. Behaviour Change Techniques in Randomized Controlled Trials of Exercise Interventions for Cirrhosis: A Systematic Review.
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2027-01-01
-**Revista:** Liver Int
+### 2. Translation, cross-cultural adaptation of longitudinal curriculum objectives in sexual health to Brazilian medical education.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2026-09-21
+**Revista:** Sex Med
 **Tipo:** No especificado
-**Autores:** Johnson E, Bello A, Hyde A, Kennedy M, Evon DM, Ufere N, Watt M, Tandon P.
-**PMID:** 43168350  **DOI:** 10.1111/liv.71015
+**Autores:** Neto TA, de Oliveira Valentino TC, Facio Junior FN.
+**PMID:** 42769748  **DOI:** 10.1093/sexmed/qfag090
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43168350/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42769748/
 
-### 7. Comparative effectiveness of antimicrobial regimens for melioidosis: a systematic review of published studies
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2026-12-12
-**Revista:** Infez Med
-**Tipo:** No especificado
-**Autores:** Gupta N, Kumari P, Tirlangi P, Mukhopadhyay C, Kaur H.
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
-
-### 8. The association between dietary intake and urinary metabolites among children: a systematic review
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2026-12-10
-**Revista:** Front Nutr
-**Tipo:** No especificado
-**Autores:** Chandrasiri T, Athauda L, Kasturiratne A, Frost G, Forouhi N.
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
-
-### 9. Effects of Biofeedback Interventions on Psychological, Physiological, and Pain-Related Outcomes in Employees: Systematic Review and Meta-Analysis of Randomized Controlled Trials.
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2026-12-09
-**Revista:** J Med Internet Res
-**Tipo:** No especificado
-**Autores:** Ye X, Liang R, Liu R.
-**PMID:** 43159712  **DOI:** 10.2196/92098
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43159712/
-
-### 10. World models in gastrointestinal endoscopy and abdominal surgery: A protocol of systematic review.
-**Área:** Inteligencia artificial y tecnología médica
-**Fecha:** 2026-12-04
-**Revista:** PLoS One
-**Tipo:** No especificado
-**Autores:** Gong EJ, Bang CS.
-**PMID:** 43138197  **DOI:** 10.1371/journal.pone.0363736
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43138197/
-
-### 11. Epicardial Adipose Tissue Radiomics on Cardiac CT: A Systematic Review of Cardiovascular Applications and Methodological Challenges
-**Área:** Inteligencia artificial y tecnología médica
-**Fecha:** 2026-12-01
-**Revista:** Diagnostics (Basel)
-**Tipo:** No especificado
-**Autores:** Popa L, Boca B, Jula D, Tomoaia R, Schiau C, Roman A, Lupșor-Platon M.
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
-
-### 12. Contemporary Strategies for Hearing Preservation in Vestibular Schwannoma Management: A Systematic Review, Meta-Analysis, and Proposed Evidence-Informed Clinical Framework
-**Área:** Inteligencia artificial y tecnología médica
-**Fecha:** 2026-12-01
-**Revista:** Healthcare (Basel)
-**Tipo:** No especificado
-**Autores:** Aliyeva A, Hajiyev Y, Mann S, Ambrose E, Mustafayeva S, Nevzati E, Nasirov R.
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
-
-### 13. Omitting compressive chest fixation after chest tube removal delivers benefits for patients undergoing uniportal video-assisted thoracoscopic lobectomy: A multi-centre, prospective, randomized controlled trial.
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2027
-**Revista:** International journal of nursing studies advances
-**Tipo:** Journal Article
-**Autores:** Lin M, Ou Y, Yin H, Zhou Y, Hu Y, Jiao H, Wang H, Yang L
-**PMID:** 43140867  **DOI:** 10.1016/j.ijnsa.2026.100759
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43140867/
-
-### 14. Association between short-term versus long-term public holidays and maternal and neonatal outcomes: a retrospective cohort study.
-**Área:** Urgencias, cuidados críticos y sepsis
-**Fecha:** 2027
-**Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
-**Tipo:** Journal Article
-**Autores:** Guan X, Zhou X, Lu X, Zhong W, Pu L, Su S
-**PMID:** 43144928  **DOI:** 10.1080/14767058.2026.2766766
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43144928/
-
-### 15. Clinical competency learning curves in novice intensive care nurses across 21 skills: A multicenter longitudinal study.
-**Área:** Urgencias, cuidados críticos y sepsis
-**Fecha:** 2027
-**Revista:** International journal of nursing studies advances
-**Tipo:** Journal Article
-**Autores:** Rahimi-Bashar F, Ait Hssain A, Pandian V, Fawzy Hassan I, GohariMogadam K, Vahedian-Azimi A
-**PMID:** 43156447  **DOI:** 10.1016/j.ijnsa.2026.100757
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43156447/
-
-### 16. Identifying moderators and characterizing responder subgroups of complementary and integrative health treatment among active-duty service members with chronic pain: A secondary analysis of a quasi-experimental cohort study using a causal forest approach.
-**Área:** Inteligencia artificial y tecnología médica
+### 3. Identifying moderators and characterizing responder subgroups of complementary and integrative health treatment among active-duty service members with chronic pain: A secondary analysis of a quasi-experimental cohort study using a causal forest approach.
+**Área:** Genética, genómica y medicina molecular
 **Fecha:** 2027
 **Revista:** International journal of nursing studies advances
 **Tipo:** Journal Article
@@ -165,8 +35,8 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43107336/
 
-### 17. Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.
-**Área:** Inteligencia artificial y tecnología médica
+### 4. Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.
+**Área:** Fisiología, bioquímica y biología celular
 **Fecha:** 2027
 **Revista:** In vitro models
 **Tipo:** Journal Article, Review
@@ -175,8 +45,8 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43061281/
 
-### 18. Human blood-brain barrier models for intracerebral hemorrhage: From conventional in vitro systems to advanced microphysiological platforms.
-**Área:** Medicina regenerativa y terapias avanzadas
+### 5. Human blood-brain barrier models for intracerebral hemorrhage: From conventional in vitro systems to advanced microphysiological platforms.
+**Área:** Genética, genómica y medicina molecular
 **Fecha:** 2027
 **Revista:** In vitro models
 **Tipo:** Journal Article, Review
@@ -185,18 +55,28 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43104993/
 
-### 19. EEG in immune effector cell-associated neurotoxicity syndrome after CAR T-cell therapy: Risk stratification and clinical applications.
-**Área:** Inteligencia artificial y tecnología médica
+### 6. Biomimetic cell membrane-coated nanoparticles: engineering strategies, therapeutic applications, and clinical perspectives.
+**Área:** Genética, genómica y medicina molecular
 **Fecha:** 2027
-**Revista:** Clinical neurophysiology practice
+**Revista:** In vitro models
 **Tipo:** Journal Article, Review
-**Autores:** Giulia L, Giovanni A, Maria L, Ilaria C, Vincenzo DL, Antonello G
-**PMID:** 43163840  **DOI:** 10.1016/j.cnp.2026.100527
+**Autores:** Saini S, Yadav S, Prajapati S
+**PMID:** 43169011  **DOI:** 10.1007/s44164-026-00166-2
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43163840/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43169011/
 
-### 20. Next-generation anti-obesity drugs: emerging molecular targets and translational opportunities.
-**Área:** Inteligencia artificial y tecnología médica
+### 7. Engineering herbicide tolerance through genome editing: molecular mechanisms, technological generations, and prospects for canola improvement.
+**Área:** Genética, genómica y medicina molecular
+**Fecha:** 2027
+**Revista:** GM crops & food
+**Tipo:** Journal Article, Review
+**Autores:** Nadeem A, Fiaz S, Khalili A, Bakhsh A, Shahid M, Nawaz A, Amin A, Alatawi I
+**PMID:** 43164340  **DOI:** 10.1080/21645698.2026.2773187
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43164340/
+
+### 8. Next-generation anti-obesity drugs: emerging molecular targets and translational opportunities.
+**Área:** Fisiología, bioquímica y biología celular
 **Fecha:** 2027
 **Revista:** Journal of diabetes and metabolic disorders
 **Tipo:** Journal Article, Review
@@ -205,88 +85,28 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43065563/
 
-### 21. The New EU regulatory model for gene-edited crops and its global Implications.
-**Área:** Medicina regenerativa y terapias avanzadas
+### 9. Targeting mechanosensitive channels activation for foodborne bacterial control: State of the art and future application horizons.
+**Área:** Microbiología, infectología y resistencia antimicrobiana
 **Fecha:** 2027
-**Revista:** GM crops & food
+**Revista:** Food microbiology
 **Tipo:** Journal Article, Review
-**Autores:** Ham JH, Cha J, Kim HY
-**PMID:** 43150617  **DOI:** 10.1080/21645698.2026.2766747
+**Autores:** Chen M, Li H, Wang M, Hang T, Yuan S, Yao W, Yu H
+**PMID:** 43149116  **DOI:** 10.1016/j.fm.2026.105372
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43150617/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43149116/
 
-### 22. Targeting endogenous stem cells: a novel regenerative strategy for intervertebral disc degeneration.
-**Área:** Medicina regenerativa y terapias avanzadas
-**Fecha:** 2026-09-07
-**Revista:** Stem Cell Res Ther
+### 10. Integrating teaching of neurological diseases: a scoping review of challenges and strategies.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2026-08-20
+**Revista:** BMC Med Educ
 **Tipo:** No especificado
-**Autores:** Hou X, Dai B, Jiang J, Dai J, Zhang B, Shen Y.
-**PMID:** 43108088  **DOI:** 10.1186/s13287-026-05290-0
+**Autores:** Gan Q, Le J, Cao L.
+**PMID:** 43040502  **DOI:** 10.1186/s12909-026-10179-w
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43108088/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43040502/
 
-### 23. Pregnancy-associated descending necrotizing mediastinitis: a scoping review with an illustrative institutional case.
-**Área:** Urgencias, cuidados críticos y sepsis
-**Fecha:** 2026-11-30
-**Revista:** Ann Med Surg (Lond)
-**Tipo:** No especificado
-**Autores:** Ionescu C, Cambrea SC, Bulbuc I, Neagu E, Caraban B.
-**PMID:** 43164034  **DOI:** 10.1097/ms9.0000000000005857
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43164034/
-
-### 24. Conservative Oxygen Strategies in Pediatric Critical Care: A Narrative Review to Inform Patient Selection and Oxygen Management.
-**Área:** Urgencias, cuidados críticos y sepsis
-**Fecha:** 2026-11-12
-**Revista:** Children (Basel)
-**Tipo:** No especificado
-**Autores:** Inata Y, West JR, Exelbert EJ.
-**PMID:** 43089704  **DOI:** 10.3390/children13111572
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43089704/
-
-### 25. The epidemiology and control policies of neglected tropical diseases in Benin: A scoping review.
-**Área:** Epidemiología, salud pública y prevención
-**Fecha:** 2026-11-30
-**Revista:** PLoS Negl Trop Dis
-**Tipo:** No especificado
-**Autores:** Degnonvi H, Yemadje BV, Dakle M, Ndayishimiye Y, Sossou MG, Hekpazo PB, Padonou G, Paul E.
-**PMID:** 43112308  **DOI:** 10.1371/journal.pntd.0014885
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43112308/
-
-### 26. Understanding diabetes through social determinants of health: An umbrella review in the Eastern Mediterranean Region.
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2027
-**Revista:** Journal of diabetes and metabolic disorders
-**Tipo:** Journal Article, Review
-**Autores:** Jafarzadeh J, Mohamadi E, Namazi N, Yaftian F, Mostafavi H, Noorimotlagh Z, Bakhtiari A, Olyaeemanesh A
-**PMID:** 43065792  **DOI:** 10.1007/s40200-026-02131-y
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43065792/
-
-### 27. Demodex Testing in Rosacea: Evidence Strength, Clinical Utility, and a Decision-Oriented Approach: A Narrative Review
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2026-12-12
-**Revista:** Cureus
-**Tipo:** No especificado
-**Autores:** Chen W, Ho W.
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
-
-### 28. Initiation timing, dosing strategies, and tolerance-guided adjustment of early enteral nutrition in patients with severe and predicted severe acute pancreatitis: a scoping review
-**Área:** Medicina basada en evidencia e investigación clínica
-**Fecha:** 2026-12-12
-**Revista:** Front Nutr
-**Tipo:** No especificado
-**Autores:** Geng F, Xu Z, Tan X, Liu Y, Wang J, Wang Z.
-**PMID:** —  **DOI:** —
-**Fuente:** Europe PMC
-**Enlace:** —
-
-### 29. Letter of Thanks for UEG Week 2026 Reviewers
-**Área:** Medicina regenerativa y terapias avanzadas
+### 11. Letter of Thanks for UEG Week 2026 Reviewers
+**Área:** Genética, genómica y medicina molecular
 **Fecha:** 2026-11-01
 **Revista:** United European Gastroenterol J
 **Tipo:** No especificado
@@ -295,8 +115,28 @@
 **Fuente:** Europe PMC
 **Enlace:** —
 
-### 30. 3D bioprinted bioactive hybrid matrix promotes full-thickness burn healing in a porcine model.
-**Área:** Medicina regenerativa y terapias avanzadas
+### 12. Ethnomedicine, traditional uses, phytochemistry and pharmacological activities of Curculigo orchioides Gaertn.: a comprehensive review since 1935.
+**Área:** Farmacología y nuevos tratamientos
+**Fecha:** 2027
+**Revista:** Journal of ethnopharmacology
+**Tipo:** Journal Article, Review
+**Autores:** Wang K, Wang R, Wang X, Li N
+**PMID:** 43110064  **DOI:** 10.1016/j.jep.2026.122712
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43110064/
+
+### 13. Prophage-encoded holins, endolysins, and spanins as food biocontrol candidates: current evidence and translational gaps.
+**Área:** Microbiología, infectología y resistencia antimicrobiana
+**Fecha:** 2027
+**Revista:** Food microbiology
+**Tipo:** Journal Article, Review
+**Autores:** Charway GNA, Karthikeyan A, Javaid A, Tabassum N, Kim YM, Khan F
+**PMID:** 43149110  **DOI:** 10.1016/j.fm.2026.105365
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43149110/
+
+### 14. 3D bioprinted bioactive hybrid matrix promotes full-thickness burn healing in a porcine model.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
 **Fecha:** 2027
 **Revista:** Bioactive materials
 **Tipo:** Journal Article
@@ -304,4 +144,164 @@
 **PMID:** 43170044  **DOI:** 10.1016/j.bioactmat.2026.08.032
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43170044/
+
+### 15. Assessment of biomedical hydrogels versus animal gingiva tissue: implications for engineered 3D gingival model.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2027
+**Revista:** In vitro models
+**Tipo:** Journal Article
+**Autores:** AlFatlawi ZM, Alotaibi FF, Sharifulden NSAN, Aljaber MB, Barrios Silva LV, Huang M, D'Aiuto F, Chau DYS
+**PMID:** 43105124  **DOI:** 10.1007/s44164-026-00163-5
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43105124/
+
+### 16. Comparative effects of Etanercept and Tocilizumab on skeletal muscle fibers in aged zebrafish.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2027
+**Revista:** Journal of diabetes and metabolic disorders
+**Tipo:** Journal Article
+**Autores:** Abbaspour F, Shokrpoor S, Delgarm A, Razi F, Heshmat R, Mohammadi H, Shafiee G
+**PMID:** 43094861  **DOI:** 10.1007/s40200-026-02134-9
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43094861/
+
+### 17. Multi-Loop Traction Device-Assisted Papillary Traction During Single-Balloon Enteroscopy-Assisted Endoscopic Retrograde Cholangiopancreatography After Roux-en-Y Gastrectomy: A Four-Case Series.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2027
+**Revista:** DEN open
+**Tipo:** Journal Article
+**Autores:** Hirata D, Komoto S, Horiuchi T, Yoshioka M, Takahashi S, Furuhashi H, Narimatsu K, Hokari R
+**PMID:** 43054790  **DOI:** 10.1002/deo2.70471
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43054790/
+
+### 18. Multifocal retinal artery occlusion after postauricular injection of triamcinolone acetonide mixed with mannitol and herb extract: A case report.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2027
+**Revista:** American journal of ophthalmology case reports
+**Tipo:** Case Reports, Journal Article
+**Autores:** Zhang X, Wang X, Feng J, Zhang X
+**PMID:** 43163436  **DOI:** 10.1016/j.ajoc.2026.102712
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43163436/
+
+### 19. Will this course transfer? An analysis of anatomy and physiology syllabi and instructor interviews.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2027
+**Revista:** Advances in physiology education
+**Tipo:** Journal Article
+**Autores:** Johnson SN, Xiong J, Anderson LC
+**PMID:** 43119328  **DOI:** 10.1152/advan.90029.2026
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43119328/
+
+### 20. ESICM LIVES 2026.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2026-10-09
+**Revista:** Intensive Care Med Exp
+**Tipo:** No especificado
+**Autores:** No disponible
+**PMID:** 42855639  **DOI:** 10.1186/s40635-026-00962-w
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42855639/
+
+### 21. Ritualized reflection in human dissection: Liminality, ethical negotiation, and professional identity formation among South Korean medical students.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2026-07-13
+**Revista:** Anat Sci Educ
+**Tipo:** No especificado
+**Autores:** Lee JK, Kim H, Yoo HH.
+**PMID:** 42439292  **DOI:** 10.1002/ase.70312
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42439292/
+
+### 22. IFAA Recommendations for good practice for the donation and anatomical study of human remains (revised 2026).
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2026-07-01
+**Revista:** Anat Sci Educ
+**Tipo:** No especificado
+**Autores:** Jones DG, Champney TH, Hildebrandt S, Winkelmann A, Billings B, Ghosh SK, Gürses İA, Pais D, Schmitt B, Cornwall J.
+**PMID:** 42387808  **DOI:** 10.1002/ase.70289
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42387808/
+
+### 23. Introducing virtual microscopy at the University of Ghana during the COVID-19 pandemic-Identifying and overcoming obstacles in a low-resource learning environment.
+**Área:** Anatomía, histología, embriología y ciencias morfofuncionales
+**Fecha:** 2026-06-08
+**Revista:** Anat Sci Educ
+**Tipo:** No especificado
+**Autores:** Koney NK, Omenako SN, Adjei DN, Arko-Boham B, Hortsch M.
+**PMID:** 42261061  **DOI:** 10.1002/ase.70276
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42261061/
+
+### 24. Integrative analysis of MYBPC3 expression and circulating cMyBP-C reveals diagnostic significance in acute myocardial infarction.
+**Área:** Fisiología, bioquímica y biología celular
+**Fecha:** 2027
+**Revista:** Future science OA
+**Tipo:** Journal Article
+**Autores:** Chen JH, Zhang SL, Wang C, Liu Y, Cai QQ, Wang Y, Chen HY, Lu H
+**PMID:** 43150676  **DOI:** 10.1080/20565623.2026.2702984
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43150676/
+
+### 25. Fe-Cu co-doped electron pump coating amplifies bacteria starvation for infected bone repair of implants.
+**Área:** Fisiología, bioquímica y biología celular
+**Fecha:** 2027
+**Revista:** Bioactive materials
+**Tipo:** Journal Article
+**Autores:** Liu X, Xiang S, Zhang Y, Tan K, Tan J, Gao A, Lu Z, Liu X
+**PMID:** 43169712  **DOI:** 10.1016/j.bioactmat.2026.11.024
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43169712/
+
+### 26. Precise regulation of ferroptosis via ASRPF for diabetic osteoporosis and associated fractures.
+**Área:** Fisiología, bioquímica y biología celular
+**Fecha:** 2027
+**Revista:** Bioactive materials
+**Tipo:** Journal Article
+**Autores:** Li Y, Yang B, Tang B, Bai L, He Z, He Y, Ma W, Lin Y
+**PMID:** 43162481  **DOI:** 10.1016/j.bioactmat.2026.11.025
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43162481/
+
+### 27. Bioactive citrate-based nanoagents for attenuating retinal degeneration.
+**Área:** Fisiología, bioquímica y biología celular
+**Fecha:** 2027
+**Revista:** Bioactive materials
+**Tipo:** Journal Article
+**Autores:** He J, Zhang L, Ma W, Ye Y, Cai R, Chen F, Guo D, Shen H
+**PMID:** 43152017  **DOI:** 10.1016/j.bioactmat.2026.11.029
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43152017/
+
+### 28. Daily stress load is lower at higher glucose levels.
+**Área:** Fisiología, bioquímica y biología celular
+**Fecha:** 2026-12-10
+**Revista:** PLOS Digit Health
+**Tipo:** No especificado
+**Autores:** Kördel M, Kühnel A, Kaduk K, Guzman A, Henes M, Grahlow M, Derntl B, Kroemer NB.
+**PMID:** 43165488  **DOI:** 10.1371/journal.pdig.0001834
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43165488/
+
+### 29. Circulating lactate and macrophage H3K18 lactylation show divergent kinetics in BALB/c endotoxemia.
+**Área:** Fisiología, bioquímica y biología celular
+**Fecha:** 2026-12-04
+**Revista:** PLoS One
+**Tipo:** No especificado
+**Autores:** Prawira Y, Malik SG, Munasir Z, Widyahening IS, Dewi R, Alam A, Pudjiadi AH.
+**PMID:** 43138267  **DOI:** 10.1371/journal.pone.0363273
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43138267/
+
+### 30. Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.
+**Área:** Fisiología, bioquímica y biología celular
+**Fecha:** 2026-12-01
+**Revista:** Aging Cell
+**Tipo:** No especificado
+**Autores:** Masenga SK, Gamble-George J, Murphy A, Khan MM, Venkhatesh P, Vue Z, Kadam A, Marshall AG, Rodriguez B, Scudese E, Jenkins B, Crabtree A, Prasad P, Garza-Lopez E, Le H, Actkins KV, Zaganjor E, Wilson G, Wandira N, Afolabi J, Katti P, Evans C, Do Koo Y, Tomar D, Phillips MA, Hubert D, Dash C, Jadiya P, Ajijola OA, Ameka M, Ochayi OM, Wang E, Smith Q, McMillan R, Kirabo A, Kinder A, Miller-Fleming TW, Mobley B, Berry JD, Winn N, Exil V, Quintana AM, Neikirk K, Schafer J, Schaffer S, Kovtun O, Perez CPH, Martin PM, Mungai M, Koh A, Koh HJ, McReynolds MR, Hinton A.
+**PMID:** 43157922  **DOI:** 10.1111/acel.70875
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43157922/
 
