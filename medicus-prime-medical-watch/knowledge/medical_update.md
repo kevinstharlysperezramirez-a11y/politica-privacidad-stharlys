@@ -1,42 +1,72 @@
 # MEDICUS PRIME — Medical Intelligence Feed
 
-> Actualizado: **2026-12-24T19:27+00:00**
+> Actualizado: **2026-12-25T19:14+00:00**
 > Salida de vigilancia bibliográfica automatizada. Verifica siempre el artículo original antes de utilizar la evidencia clínicamente.
 
 ## ARTÍCULOS DETECTADOS
 
-### 1. Computational Modelling of Metastatic Prostate Cancer: A Systematic Review of Agent-Based, Hybrid, and Integrative Approaches.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2026-12-07
-**Revista:** Biology (Basel)
-**Tipo:** No especificado
-**Autores:** Ntlokwana AK, Ntwasa MM, Mudimu E.
-**PMID:** 43177473  **DOI:** 10.3390/biology15232286
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43177473/
+### 1. Epidemiological and spatial dynamics of novel vector-borne viral and bacterial emergence: A systematic review.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2027
+**Revista:** Emerging microbes & infections
+**Tipo:** Systematic Review, Journal Article
+**Autores:** Notaras A, Honeyman DA, Chughtai AA, Lim S, Quigley A, Muluneh AG, MacIntyre CR
+**PMID:** 43188431  **DOI:** 10.1080/22221751.2026.2771624
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43188431/
 
-### 2. Influence of hydroxychloroquine on congenital malformations in pregnant patients with SLE: a systematic review and meta-analysis.
-**Área:** Inmunología y reumatología
-**Fecha:** 2026-12-19
-**Revista:** Lupus Sci Med
-**Tipo:** No especificado
-**Autores:** Zhu Q, Xie H, Wang J, Xu H, Kang Y, Xia M, Zhao T.
-**PMID:** 43216810  **DOI:** 10.1136/lupus-2026-002193
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43216810/
+### 2. A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2027
+**Revista:** International journal of circumpolar health
+**Tipo:** Journal Article, Systematic Review, Review
+**Autores:** Reini K, Forsman AK, Saarela J
+**PMID:** 43231284  **DOI:** 10.1080/22423982.2026.2768573
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43231284/
 
-### 3. Diagnostic performance and reported diagnostic thresholds of serum and synovial host-response biomarkers for periprosthetic joint infection in patients with inflammatory arthritis: protocol for a systematic review and diagnostic test accuracy meta-analysis.
-**Área:** Inmunología y reumatología
-**Fecha:** 2026-10-27
-**Revista:** Front Med (Lausanne)
+### 3. What Is the Effectiveness of Trauma-Focused Psychological Therapies in Bipolar Disorder? A Systematic Review.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2027-02-01
+**Revista:** Bipolar Disord
 **Tipo:** No especificado
-**Autores:** Chen J, Zhou Q, Zhang Y, Chen J, Zheng X, Ye F.
-**PMID:** 43011413  **DOI:** 10.3389/fmed.2026.1936572
+**Autores:** Nicholls L, Richardson T, Wright K.
+**PMID:** 43190376  **DOI:** 10.1111/bdi.70235
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43011413/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43190376/
 
-### 4. Pharmacological induction and the risk of amniotic fluid embolism and disseminated intravascular coagulation: a meta-analysis.
-**Área:** Ginecología y obstetricia
+### 4. Disparities in diabetes outcomes among individuals with and without mental disorders: a systematic review and meta-analysis.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-12-01
+**Revista:** EClinicalMedicine
+**Tipo:** No especificado
+**Autores:** Wagner E, Højlund M, Francia L, Pejčić AV, Mortazavi M, Jäger I, Fiedorowicz JG, Ernst Nielsen R, Holt RIG, Correll CU, Cortese S, Firth J, Fusar-Poli P, Hartman CA, Larsson H, De Giorgi R, Lindgren P, Manchia M, De Prisco M, Rubaiyat R, Skonieczna-Żydecka K, Marx W, Hasan A, Stubbs B, Taipale H, Vancampfort D, Veronese N, Vieta E, Gosling C, Solmi M.
+**PMID:** 43163261  **DOI:** 10.1016/j.eclinm.2026.104366
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43163261/
+
+### 5. Effect of soft Chinese martial arts on depressive symptoms among college students: a systematic review and meta-analysis.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-10-20
+**Revista:** Front Psychiatry
+**Tipo:** No especificado
+**Autores:** Shi L, Wang Q, Li W, Xie W.
+**PMID:** 42979354  **DOI:** 10.3389/fpsyt.2026.1850402
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42979354/
+
+### 6. Comparing mental health treatment outcomes for autistic and non-autistic people: a systematic review
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-10-13
+**Revista:** 
+**Tipo:** No especificado
+**Autores:** Griffiths JL, Elise F, Thompson J, Li S, Olive RR, Bhutta A, Liu W, Holden M, Mandiangu M, Baptiste D, Appleton R, Barnett P, Conneely M, Goldsmith L, Halvorsrud K, Lewis HK, Nyikavaranda P, Edbrooke-Childs J, Mandy W, Onwumere J, Totsika V, Trevillion K, Lloyd-Evans B, Simpson A, Johnson S.
+**PMID:** —  **DOI:** 10.64898/2026.10.08.26364831
+**Fuente:** Europe PMC
+**Enlace:** https://doi.org/10.64898/2026.10.08.26364831
+
+### 7. Pharmacological induction and the risk of amniotic fluid embolism and disseminated intravascular coagulation: a meta-analysis.
+**Área:** Urgencias, cuidados críticos y sepsis
 **Fecha:** 2027
 **Revista:** Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology
 **Tipo:** Journal Article, Meta-Analysis, Systematic Review, Review
@@ -45,28 +75,48 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43231394/
 
-### 5. Pregnancy Outcomes in Women With Endometriosis: A Systematic Review and Meta-Analysis of Maternal and Neonatal Complications.
-**Área:** Ginecología y obstetricia
-**Fecha:** 2026-11-04
+### 8. The sepsis trial landscape: a domain-specific systematic review and meta-analysis of adult sepsis randomized controlled trials.
+**Área:** Urgencias, cuidados críticos y sepsis
+**Fecha:** 2026-11-17
+**Revista:** Crit Care
+**Tipo:** No especificado
+**Autores:** Premer C, Starahs M, Hare JM, Merchant RC.
+**PMID:** 43074020  **DOI:** 10.1186/s13054-026-06393-z
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43074020/
+
+### 9. The role of communication channels in risk perception and crisis response during health emergencies in sub-Saharan Africa: A systematic review protocol.
+**Área:** Epidemiología, salud pública y prevención
+**Fecha:** 2026-12-22
+**Revista:** PLoS One
+**Tipo:** No especificado
+**Autores:** Boateng PA, Osei Duah Junior I, Ampong J, Thompson E.
+**PMID:** 43227163  **DOI:** 10.1371/journal.pone.0364585
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43227163/
+
+### 10. Behaviour Change Techniques in Randomized Controlled Trials of Exercise Interventions for Cirrhosis: A Systematic Review.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2027-01-01
+**Revista:** Liver Int
+**Tipo:** No especificado
+**Autores:** Johnson E, Bello A, Hyde A, Kennedy M, Evon DM, Ufere N, Watt M, Tandon P.
+**PMID:** 43168350  **DOI:** 10.1111/liv.71015
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43168350/
+
+### 11. Efficacy and Safety of Buccal Midazolam for Acute Seizures in Pediatric Populations: A Systematic Review of Randomized Controlled Trials
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2026-12-19
 **Revista:** Cureus
 **Tipo:** No especificado
-**Autores:** Prasad A, Bharti M, V M, Shah S, Goda JB, Somasekar S, Shukla AK.
-**PMID:** 43141653  **DOI:** 10.7759/cureus.119104
+**Autores:** Alqamshi S, Aldarisi F, Alharbi H, Alsaedi B, Razaiq A, Khalil A, Alshaer A, Alharbi M, Abutaki M, Aloafi B, Albedaiwi B, Alotibi A, Alzhrani H, Othman M, Alshahrani H.
+**PMID:** —  **DOI:** —
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43141653/
+**Enlace:** —
 
-### 6. Early Initiation of Thyroid Hormone Therapy Versus Watchful Waiting or Delayed Treatment or no Treatment in Subclinical Hypothyroidism: A Systematic Review and Meta-analysis Protocol.
-**Área:** Ginecología y obstetricia
-**Fecha:** 2026-09-29
-**Revista:** F1000Res
-**Tipo:** No especificado
-**Autores:** Gandhi AP, Deshmukh KP, Kaliyappan A, Bang A, Gangane N.
-**PMID:** 42800939  **DOI:** 10.12688/f1000research.179360.3
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42800939/
-
-### 7. Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.
-**Área:** Inmunología y reumatología
+### 12. Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.
+**Área:** Medicina basada en evidencia e investigación clínica
 **Fecha:** 2027
 **Revista:** Lancet (London, England)
 **Tipo:** Journal Article, Randomized Controlled Trial, Clinical Trial, Phase III, Multicenter Study
@@ -75,108 +125,68 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43112881/
 
-### 8. Chinese expert consensus on the clinical application of stromal vascular fraction combined with bone marrow flushing for osteonecrosis of the femoral head.
-**Área:** Cirugía, trauma y ortopedia
-**Fecha:** 2026-09-27
-**Revista:** J Orthop Translat
+### 13. Prescription patterns of psychotropic drugs after implementation of the Primary Care Behavioral Health model in Swedish primary care.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2027
+**Revista:** Scandinavian journal of primary health care
+**Tipo:** Journal Article, Pragmatic Clinical Trial
+**Autores:** Feldin V, Bergman Nordgren L, Nilsen P, Sjögerén J, Thomas K, Israelsson Larsen H
+**PMID:** 43235869  **DOI:** 10.1080/02813432.2026.2773860
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43235869/
+
+### 14. Evidence-Based Guideline on Blood Donor Recruitment in Sub-Saharan Africa.
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2026-12-19
+**Revista:** Clin Public Health Guidel
 **Tipo:** No especificado
-**Autores:** Wang X, Zhang J, Cheng L, Peng J.
-**PMID:** 42835990  **DOI:** 10.1016/j.jot.2026.101192
+**Autores:** Laermans J, Jennes M, De Lepeleire S, Fisette F, D'aes T, Severijns P, Asamoah-Akuoko L, Appiah B, Meremikwu M, De Buck E.
+**PMID:** 43217359  **DOI:** 10.1002/gin2.70100
 **Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42835990/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43217359/
 
-### 9. Optimized protocol of percutaneous radiofrequency ablation for patients with sub-cardiac colorectal liver metastases: a prospective cohort study.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group
-**Tipo:** Journal Article
-**Autores:** Zhou LP, Zhang ZY, Wang S, Wu W, Wu H, Tang HW, Yan K, Wu JY
-**PMID:** 43219345  **DOI:** 10.1080/02656736.2026.2777063
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43219345/
-
-### 10. Motor difficulties and associated risk factors at 12 years in children born extremely preterm: a population-based cohort study.
-**Área:** Pediatría y neonatología
-**Fecha:** 2026-10-20
-**Revista:** Arch Dis Child
-**Tipo:** No especificado
-**Autores:** Örtqvist M, Padilla N, Montgomery C, Sävman K, Abrahamsson T, Farooqi A, Serenius F, Thorell LB, Ådén U.
-**PMID:** 42103362  **DOI:** 10.1136/archdischild-2025-329687
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/42103362/
-
-### 11. Evaluating the efficacy of high-intensity focused ultrasound on menstrual flow recovery in patients with placenta accreta spectrum: a retrospective cohort study.
-**Área:** Ginecología y obstetricia
-**Fecha:** 2027
-**Revista:** International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group
-**Tipo:** Journal Article
-**Autores:** Tang Y, Chen XM, Sun L, Wang Q, Huang GH, Hu HQ, Su B
-**PMID:** 43231098  **DOI:** 10.1080/02656736.2026.2719929
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43231098/
-
-### 12. Breast Cancer-Specific Survival and Mortality by Radiotherapy Sequence in Early-Stage Breast Cancer Patients Undergoing Breast-Conserving Surgery: A Population-Based Retrospective Cohort Study.
-**Área:** Cirugía, trauma y ortopedia
-**Fecha:** 2027
-**Revista:** Journal of investigative surgery : the official journal of the Academy of Surgical Research
-**Tipo:** Journal Article
-**Autores:** Dong H, Liu Q, Chen L, Sun M, Hou S, Liu C, Wang J
-**PMID:** 43207341  **DOI:** 10.1080/08941939.2026.2774679
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43207341/
-
-### 13. Chimeric Antigen Receptor T-cell (CAR-T) Therapy in Autoimmune Diseases: A Narrative Review
-**Área:** Inmunología y reumatología
-**Fecha:** 2026-10-19
+### 15. Artificial Intelligence for Cardiovascular Disease Prevention in Resource-Limited Settings: A Review of the Literature
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2026-12-21
 **Revista:** Cureus
 **Tipo:** No especificado
-**Autores:** Molina-Garcia I, Oliveros-Perez J, Molina-Garcia S, Guevara-Ostos A, Blanco-Contreras M, Camacho-Flores L, Rodriguez L.
+**Autores:** Farooq U, Chavda B, Modi D, Rajguru J, Bhatti N, Joseph G, Khanna K.
 **PMID:** —  **DOI:** —
 **Fuente:** Europe PMC
 **Enlace:** —
 
-### 14. Placental mechanisms of fetal growth restriction in congenital cytomegalovirus infection: direct evidence, extrapolated pathways, and critical knowledge gaps.
-**Área:** Pediatría y neonatología
+### 16. EEG in immune effector cell-associated neurotoxicity syndrome after CAR T-cell therapy: Risk stratification and clinical applications.
+**Área:** Inteligencia artificial y tecnología médica
 **Fecha:** 2027
-**Revista:** Journal of psychosomatic obstetrics and gynaecology
+**Revista:** Clinical neurophysiology practice
 **Tipo:** Journal Article, Review
-**Autores:** Zebardast A, Sadeghi F, Nedaee H, Sadeghi F
-**PMID:** 43222031  **DOI:** 10.1080/0167482X.2026.2779995
+**Autores:** Giulia L, Giovanni A, Maria L, Ilaria C, Vincenzo DL, Antonello G
+**PMID:** 43163840  **DOI:** 10.1016/j.cnp.2026.100527
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43222031/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43163840/
 
-### 15. Surface-functionalized cellulose nanocrystals for precision injectable drug delivery.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Future science OA
-**Tipo:** Journal Article, Review
-**Autores:** Priya S, Malviya R, Vandana, Chandra P, Sundram S, Gupta B, Arockiam D
-**PMID:** 43225055  **DOI:** 10.1080/20565623.2026.2777825
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43225055/
-
-### 16. Stromal and Regulatory T Cell Circuits in the Tumor Microenvironment and Their Therapeutic Implications: A Narrative Review
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2026-12-15
-**Revista:** Cureus
+### 17. Scoping review to map the application of artificial intelligence in assessment and treatment of addiction.
+**Área:** Inteligencia artificial y tecnología médica
+**Fecha:** 2026-12-16
+**Revista:** BMJ Open
 **Tipo:** No especificado
-**Autores:** Pan Y, Lu T, Wang J, Lu B, Ke X, Ma J.
-**PMID:** —  **DOI:** —
+**Autores:** Crowley D, Ravichandran N, Kenny B, Van Hout MC, Cullen W.
+**PMID:** 43199086  **DOI:** 10.1136/bmjopen-2026-121915
 **Fuente:** Europe PMC
-**Enlace:** —
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43199086/
 
-### 17. Rotavirus vaccines product review 20 years of Rotarix and RotaTeq - where are we now?
-**Área:** Pediatría y neonatología
-**Fecha:** 2027
-**Revista:** Human vaccines & immunotherapeutics
-**Tipo:** Journal Article, Review
-**Autores:** Middleton B, Dey A, Macartney K
-**PMID:** 43231084  **DOI:** 10.1080/21645515.2026.2780431
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43231084/
+### 18. Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges.
+**Área:** Psiquiatría y salud mental
+**Fecha:** 2026-11-27
+**Revista:** JMIR Ment Health
+**Tipo:** No especificado
+**Autores:** Babaei R, Cheng S, Li D, Cao J, Zhao S.
+**PMID:** 43115015  **DOI:** 10.2196/101785
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43115015/
 
-### 18. Maternal colostrum in preterm infants: from passive transfer to mucosal immune priming.
-**Área:** Pediatría y neonatología
+### 19. Maternal colostrum in preterm infants: from passive transfer to mucosal immune priming.
+**Área:** Urgencias, cuidados críticos y sepsis
 **Fecha:** 2027
 **Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article, Review
@@ -185,48 +195,78 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43223623/
 
-### 19. Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.
-**Área:** Pediatría y neonatología
+### 20. Scenario-based prioritization of conservative intrapartum management for abnormal cardiotocography: a narrative review.
+**Área:** Urgencias, cuidados críticos y sepsis
 **Fecha:** 2027
 **Revista:** The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
 **Tipo:** Journal Article, Review
-**Autores:** Kilbride H, McGowan EC
-**PMID:** 43199143  **DOI:** 10.1080/14767058.2026.2769723
+**Autores:** Xodo S, Del Pin A, Baccarini G, Driul L
+**PMID:** 43218147  **DOI:** 10.1080/14767058.2026.2762611
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43199143/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43218147/
 
-### 20. Letter of Thanks for UEG Week 2026 Reviewers
-**Área:** Pediatría y neonatología
-**Fecha:** 2026-11-01
-**Revista:** United European Gastroenterol J
+### 21. Epigenetic regulation in post-cardiac arrest syndrome: mechanisms, biomarkers, and translational prospects - a narrative review.
+**Área:** Urgencias, cuidados críticos y sepsis
+**Fecha:** 2027
+**Revista:** Epigenetics
+**Tipo:** Journal Article, Review
+**Autores:** Jiang ZH, Wang XS, Shao R, Tang ZR
+**PMID:** 43203216  **DOI:** 10.1080/15592294.2026.2771587
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43203216/
+
+### 22. Conservative Oxygen Strategies in Pediatric Critical Care: A Narrative Review to Inform Patient Selection and Oxygen Management.
+**Área:** Urgencias, cuidados críticos y sepsis
+**Fecha:** 2026-11-12
+**Revista:** Children (Basel)
 **Tipo:** No especificado
-**Autores:** No disponible
+**Autores:** Inata Y, West JR, Exelbert EJ.
+**PMID:** 43089704  **DOI:** 10.3390/children13111572
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43089704/
+
+### 23. Global asymmetries in the production and dissemination of HIV PrEP literature: A mapping review (2001-2024).
+**Área:** Epidemiología, salud pública y prevención
+**Fecha:** 2027
+**Revista:** Global public health
+**Tipo:** Journal Article, Review
+**Autores:** Herik de Oliveira K, Mora Cárdenas CM, Honorato IB, Guerra CBM, Barp LFG, Bercht G, Junior FJDS, Câmara FDDS
+**PMID:** 43204586  **DOI:** 10.1080/17441692.2026.2774575
+**Fuente:** PubMed
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43204586/
+
+### 24. Measles importation in the United States during the post elimination era: A scoping review.
+**Área:** Epidemiología, salud pública y prevención
+**Fecha:** 2026-12-16
+**Revista:** PLOS Glob Public Health
+**Tipo:** No especificado
+**Autores:** Fichet CA, Rifai AA, Pittman Ratterree DC, Ndeffo-Mbah ML.
+**PMID:** 43197736  **DOI:** 10.1371/journal.pgph.0007317
+**Fuente:** Europe PMC
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43197736/
+
+### 25. Platelet-Rich Plasma in Dermatology: A Narrative Review and Proposed Roadmap to Standardization
+**Área:** Medicina basada en evidencia e investigación clínica
+**Fecha:** 2026-12-22
+**Revista:** Cureus
+**Tipo:** No especificado
+**Autores:** Arora G, Arora S.
 **PMID:** —  **DOI:** —
 **Fuente:** Europe PMC
 **Enlace:** —
 
-### 21. The Effect of Vitamins During Pregnancy on Pregnancy and Assisted Reproduction Outcomes: An Umbrella Review.
-**Área:** Ginecología y obstetricia
-**Fecha:** 2026-10-29
-**Revista:** J Clin Med
-**Tipo:** No especificado
-**Autores:** Zhang Y, Liu H, Qin L, Gao R.
-**PMID:** 43030578  **DOI:** 10.3390/jcm15218434
-**Fuente:** Europe PMC
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43030578/
-
-### 22. Modified Xuefu Zhuyu Decoction ameliorates chronic salpingitis in rabbits via the TGF‑β1/smads/CTGF signaling pathway.
-**Área:** Inmunología y reumatología
+### 26. Pegcetacoplan for paroxysmal nocturnal hemoglobinuria in clinical practice: real-world data from Switzerland.
+**Área:** Urgencias, cuidados críticos y sepsis
 **Fecha:** 2027
-**Revista:** Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology
-**Tipo:** Journal Article
-**Autores:** Jiang S, Dong H, Gao X, Tan Y
-**PMID:** 43233351  **DOI:** 10.1080/01443615.2026.2763970
+**Revista:** Hematology (Amsterdam, Netherlands)
+**Tipo:** Journal Article, Multicenter Study
+**Autores:** Häfliger E, Drexler B, Holbro A, Bissig M, Stüssi G, Fiorelli N, Lovey PY, Rovó A
+**PMID:** 43238220  **DOI:** 10.1080/16078454.2026.2782258
 **Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43233351/
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43238220/
 
-### 23. Infertility-related psychological counseling and willingness to use artificial intelligence-based counseling among Korean women attempting pregnancy.
-**Área:** Ginecología y obstetricia
+### 27. Infertility-related psychological counseling and willingness to use artificial intelligence-based counseling among Korean women attempting pregnancy.
+**Área:** Inteligencia artificial y tecnología médica
 **Fecha:** 2027
 **Revista:** Journal of psychosomatic obstetrics and gynaecology
 **Tipo:** Journal Article
@@ -235,8 +275,8 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43191783/
 
-### 24. Machine learning based pregnancy prediction among subfertile couples.
-**Área:** Ginecología y obstetricia
+### 28. Machine learning based pregnancy prediction among subfertile couples.
+**Área:** Inteligencia artificial y tecnología médica
 **Fecha:** 2027
 **Revista:** Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology
 **Tipo:** Journal Article
@@ -245,8 +285,8 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43237656/
 
-### 25. Large Language Models for Perioperative Anal Fistula Education: A CHART-Guided Evaluation of Safety, Information Quality, and Stability.
-**Área:** Ginecología y obstetricia
+### 29. Large Language Models for Perioperative Anal Fistula Education: A CHART-Guided Evaluation of Safety, Information Quality, and Stability.
+**Área:** Inteligencia artificial y tecnología médica
 **Fecha:** 2027
 **Revista:** Journal of investigative surgery : the official journal of the Academy of Surgical Research
 **Tipo:** Journal Article
@@ -255,53 +295,13 @@
 **Fuente:** PubMed
 **Enlace:** https://pubmed.ncbi.nlm.nih.gov/43220098/
 
-### 26. Total superoxide dismutase and Intensive Care Unit length of stay in patients undergoing Coronary Artery Bypass surgery.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Redox report : communications in free radical research
-**Tipo:** Journal Article
-**Autores:** Iswanti FC, Ratih US, Horhoruw ZF, Hardiany NS, Ardiyan A, Zahara R, Ridatasatria AK, Oceandy D
-**PMID:** 43226727  **DOI:** 10.1080/13510002.2026.2781741
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43226727/
-
-### 27. Productivity loss associated with breast and gynecologic cancers in Asia-Pacific settings.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Journal of medical economics
-**Tipo:** Journal Article
-**Autores:** Gokhale S, Siddiqui AH, Meiwald A, Fox A, Ihm SY, Hsu D, van Bavel J, Gambhir M
-**PMID:** 43237542  **DOI:** 10.1080/13696998.2026.2776135
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43237542/
-
-### 28. METTL3-mediated NEK2 m6A modification enhances epithelial-mesenchymal transition in colorectal cancer cells.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Epigenetics
-**Tipo:** Journal Article
-**Autores:** Cheng M, Zhan X, Wang S, Li Y
-**PMID:** 43227208  **DOI:** 10.1080/15592294.2026.2771564
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43227208/
-
-### 29. Loss of p27Kip1 causes metabolic reprogramming and is sufficient to induce a Warburg effect and glutamine addiction in untransformed cells.
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2027
-**Revista:** Cell cycle (Georgetown, Tex.)
-**Tipo:** Journal Article
-**Autores:** Rolland L, Mitri E, Dozier C, Aguirrebengoa M, Nemazanyy I, Joffre C, Sarry JE, Hatzoglou A
-**PMID:** 43224658  **DOI:** 10.1080/15384101.2026.2780380
-**Fuente:** PubMed
-**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43224658/
-
-### 30. Lactylation and radiation response in colorectal cancer: a critical evidence map and validation roadmap
-**Área:** Oncología e inmunoterapia
-**Fecha:** 2026-12-15
-**Revista:** Front Oncol
+### 30. Evolution of imaging technologies and emerging artificial intelligence in vitreoretinal surgery: a bibliometric and knowledge-mapping analysis.
+**Área:** Inteligencia artificial y tecnología médica
+**Fecha:** 2026-12-09
+**Revista:** Front Med (Lausanne)
 **Tipo:** No especificado
-**Autores:** Yang K, Piao Z.
-**PMID:** —  **DOI:** —
+**Autores:** Li Y, Fu X, Chen Y, Xiao L, Huang L, Chen D.
+**PMID:** 43236233  **DOI:** 10.3389/fmed.2026.2003291
 **Fuente:** Europe PMC
-**Enlace:** —
+**Enlace:** https://pubmed.ncbi.nlm.nih.gov/43236233/
 
